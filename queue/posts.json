@@ -2770,5 +2770,180 @@
       "reels/r8-viral9.mp4"
     ],
     "caption": "We tested the viral strategy #9: buy the 52-week high. On Solana: 5 trades, 5 wins, +6,651%. 🚀\n\nThe rule: price closes above its highest point of the past year: buy. Closes below the 50-day average: sell.\n\nSame 12 markets, Jan 2020 to Oct 2026, $10,000 each, fees included:\n• Profitable on all 12\n• Bitcoin +503%, Tesla +390%, Nvidia +291%\n• Smaller worst drop than holding on 11 of 12 (Bitcoin -28% vs -77%)\n• Only 5 to 18 trades per market in almost 7 years\n\nHonest catch: it beat simply holding on 0 of 12. Solana +6,651% vs +11,253% for holding. And on Apple it barely moved: +1.6%.\n\n5 trades is not proof of anything. It's a calm way to ride big trends, not a shortcut.\n\nWant to test any rule yourself before you trust it? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest, 12 markets, Jan 2020 to Oct 2026, fees included. Past results do not predict future results. Not financial advice. Tested, not trusted.\nVoiceover is AI-generated.\n#breakout #backtesting #tradingstrategy #solana #aitrading"
+  },
+  {
+    "key": "K01-3D-VIRAL10-RSI2",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-08T01:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b30-k/viral10-01.jpg",
+      "b30-k/viral10-02.jpg",
+      "b30-k/viral10-03.jpg",
+      "b30-k/viral10-04.jpg",
+      "b30-k/viral10-05.jpg",
+      "b30-k/viral10-06.jpg"
+    ],
+    "caption": "We tested the viral strategy #10: the RSI(2) dip bot. On Nvidia it won 80% of 64 trades. 🎯\n\nThe rule: price is above its 200-day average, and RSI(2) drops under 10 (a sharp 1-2 day panic): buy. Price closes back above the 5-day average: sell.\n\nWe ran it on Bitcoin, Ethereum, Solana, the S&P 500, Nasdaq, Nvidia, Tesla, Apple, gold, Meta, Netflix and AMD. Daily, Jan 2020 to Oct 2026, $10,000 each, fees included.\n\n• 55% to 80% of trades won\n• Nvidia +194%, AMD +137%, Bitcoin +119%\n• S&P 500: worst drop -8.8% vs -34% for holding\n• Profitable on 10 of 12\n\nHonest catch: it beat simply holding on 0 of 12. Nvidia +194% vs +3,352% for holding. It sits in cash most of the time, so it misses big runs. And it lost money on Solana and Netflix.\n\nA high win rate is not the same as making the most money. Want to test any rule yourself before you trust it? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest, 12 markets, Jan 2020 to Oct 2026, fees included. Past results do not predict future results. Not financial advice. Tested, not trusted.\n#rsi #backtesting #tradingstrategy #nvidia #aitrading"
+  },
+  {
+    "key": "K02-3D-TEAM",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-08T13:00:00Z",
+    "keyword": "TEAM",
+    "media": [
+      "b30-k/team2-01.jpg",
+      "b30-k/team2-02.jpg",
+      "b30-k/team2-03.jpg",
+      "b30-k/team2-04.jpg",
+      "b30-k/team2-05.jpg",
+      "b30-k/team2-06.jpg"
+    ],
+    "caption": "Before I buy anything, 6 AI agents fight about it. ⚔️\n\nOne brain falls in love with an idea. Six agents with one job each catch what it misses.\n\nThe team:\n• Macro analyst: rates, oil, the big picture\n• Fundamental analyst: earnings, debt, valuation\n• Technical analyst: trend, levels, momentum\n• Devil's Advocate: argues against you. Every single time\n• Risk manager: can veto anything. Too big, earnings tomorrow, no stop: blocked\n• Portfolio manager: one verdict. Pass, watch, or candidate\n\nYou still make the call. The point is to kill weak ideas before they cost you money.\n\nHonest catch: AI can be wrong, and a good argument is not a guarantee. It's a research team, not a crystal ball.\n\nWant the full 6-agent team? Comment TEAM and I'll DM you the roles, the rules and the setup prompt. Free.\n\nEducational only. It never places a trade. AI can be wrong. Not financial advice. You make every call.\n#aitrading #claudeai #stockmarket #investing #tradingtools"
+  },
+  {
+    "key": "K03-3D-MACD-BTC-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-08T16:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r9-macd2.mp4"
+    ],
+    "caption": "Bitcoin. 2 lines. 11 years. +40,770%. 🟠\n\nThe viral MACD bot: the fast line crosses above the slow line: buy. Crosses below: sell. That's the whole bot.\n\nOur own backtest on Bitcoin, Jan 2015 to Nov 2026, $10,000 start, fees included:\n• MACD bot: +40,770%\n• Just holding: +24,319%\n• Worst drop: -51% vs -83%\n\nNow the part most accounts won't show you. Start the same bot in 2020 and holding wins: +660% vs +988%. Same rules. The start date changes everything.\n\nHonest catch: only 42% of its 144 trades won. Lots of small losses, a few giant wins. Most people quit during the losing streaks.\n\nThat's why I test before I trust. Want the free prompt that backtests any idea for you? Comment BACKTEST.\n\nHypothetical backtest, Bitcoin, Jan 2015 to Nov 2026, fees included. Past results do not predict future results. Not financial advice.\nVoiceover is AI-generated.\n#bitcoin #macd #backtesting #crypto #aitrading"
+  },
+  {
+    "key": "K04-3D-NVDA200",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-08T19:00:00Z",
+    "keyword": "TRADINGVIEW",
+    "media": [
+      "b30-k/nvda2-01.jpg",
+      "b30-k/nvda2-02.jpg",
+      "b30-k/nvda2-03.jpg",
+      "b30-k/nvda2-04.jpg",
+      "b30-k/nvda2-05.jpg",
+      "b30-k/nvda2-06.jpg"
+    ],
+    "caption": "Nvidia. 1 line. 18 trades in 12 years. +33,038%. 📈\n\nThe 200-day line rule: price closes above its 200-day average: buy. Closes below: sell. No guessing.\n\nOur own backtest on Nvidia, Jan 2015 to Oct 2026, $10,000 start, fees included:\n• 200-day line: +33,038%\n• Just holding: +42,367%\n• Worst drop: -49% vs -66% for holding\n\nYes, holding made more. I won't hide that. So why use the line? Because of the worst day. Most people don't hold through a 66% drop. They sell at the bottom.\n\nHonest catch: only 50% of its 18 trades won. It's a seatbelt, not an engine. The trend did the work.\n\nWant an indicator that passed my tests? Comment TRADINGVIEW and I'll DM you a free tested indicator + 25 TradingView prompts.\n\nHypothetical backtest, Jan 2015 to Oct 2026, fees included. Past results do not predict future results. Not affiliated with TradingView. Not financial advice.\n#nvidia #tradingview #backtesting #trendtrading #aitrading"
+  },
+  {
+    "key": "K05-3D-DIP-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-08T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r9-dip2.mp4"
+    ],
+    "caption": "My dip-buying bot won 57 of 70 S&P 500 trades. 81%. 🎯\n\nIt only buys real dips:\n1. The S&P 500 is above its 200-day average (uptrend only)\n2. RSI(2) under 20 (a big 2-day drop)\n3. The day closed near its low\nThen it buys the next open, and gets out fast: after the bounce, after 10 days, or at a hard stop.\n\nThe important part: I picked the settings on 2010-2019 only. Then I tested them on Jan 2020 to Oct 2026, years they had never seen.\n• 57 of 70 trades won (81%)\n• Worst drop -10% vs -34% for the S&P 500\n• Total +36%, profit factor 2.03\n\nHonest catch: holding the S&P 500 made more over the period. It's an index tool. I tested it on 22 markets: indexes 77-81% won, single stocks 65-75%, and on Bitcoin it lost money.\n\nWant to test your own dip rule? Comment BACKTEST and I'll send you the free prompt.\n\nHypothetical backtest, Jan 2020 to Oct 2026, fees included. Past results do not predict future results. Not financial advice.\nVoiceover is AI-generated.\n#sp500 #dipbuying #backtesting #tradingstrategy #aitrading"
+  },
+  {
+    "key": "K06-3D-VIRAL11-DONCHIAN",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-09T01:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b30-k/viral11-01.jpg",
+      "b30-k/viral11-02.jpg",
+      "b30-k/viral11-03.jpg",
+      "b30-k/viral11-04.jpg",
+      "b30-k/viral11-05.jpg",
+      "b30-k/viral11-06.jpg"
+    ],
+    "caption": "We tested the viral strategy #11: the Donchian breakout. On Solana it made +20,990%. Holding made +11,253%. 🚀\n\nThe rule: price closes above its highest point of the last 55 days: buy. Closes below the lowest point of the last 20 days: sell. The old turtle-trader style breakout.\n\nSame 12 markets, Jan 2020 to Oct 2026, $10,000 each, fees included:\n• Profitable on all 12\n• Ethereum +1,334%, Bitcoin +539%, Nvidia +385%\n• Smaller worst drop than holding on all 12 (Bitcoin -35% vs -77%)\n• Only 12 to 20 trades per market in almost 7 years\n\nHonest catch: it beat simply holding on only 2 of 12 (Solana and Netflix). The S&P 500 made +24% vs +157% for holding. Breakouts fail a lot in choppy markets.\n\nWant to test any rule yourself before you trust it? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest, 12 markets, Jan 2020 to Oct 2026 (Solana from Apr 2020), fees included. Past results do not predict future results. Not financial advice. Tested, not trusted.\n#breakout #backtesting #tradingstrategy #solana #aitrading"
+  },
+  {
+    "key": "K07-3D-DIP",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-09T13:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b30-k/dip2-01.jpg",
+      "b30-k/dip2-02.jpg",
+      "b30-k/dip2-03.jpg",
+      "b30-k/dip2-04.jpg",
+      "b30-k/dip2-05.jpg",
+      "b30-k/dip2-06.jpg"
+    ],
+    "caption": "My dip-buying bot won 57 of 70 S&P 500 trades. 81%. 🎯\n\nIt only buys real dips:\n1. The S&P 500 is above its 200-day average (uptrend only)\n2. RSI(2) under 20 (a big 2-day drop)\n3. The day closed near its low\nThen it buys the next open, and gets out fast: after the bounce, after 10 days, or at a hard stop.\n\nThe important part: I picked the settings on 2010-2019 only. Then I tested them on Jan 2020 to Oct 2026, years they had never seen.\n• 57 of 70 trades won (81%)\n• Worst drop -10% vs -34% for the S&P 500\n• Total +36%, profit factor 2.03\n\nHonest catch: holding the S&P 500 made more over the period. It's an index tool. I tested it on 22 markets: indexes 77-81% won, single stocks 65-75%, and on Bitcoin it lost money.\n\nWant to test your own dip rule? Comment BACKTEST and I'll send you the free prompt.\n\nHypothetical backtest, Jan 2020 to Oct 2026, fees included. Past results do not predict future results. Not financial advice.\n#sp500 #dipbuying #backtesting #tradingstrategy #aitrading"
+  },
+  {
+    "key": "K08-3D-NVDA200-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-09T16:00:00Z",
+    "keyword": "TRADINGVIEW",
+    "media": [
+      "reels/r9-nvda2.mp4"
+    ],
+    "caption": "Nvidia. 1 line. 18 trades in 12 years. +33,038%. 📈\n\nThe 200-day line rule: price closes above its 200-day average: buy. Closes below: sell. No guessing.\n\nOur own backtest on Nvidia, Jan 2015 to Oct 2026, $10,000 start, fees included:\n• 200-day line: +33,038%\n• Just holding: +42,367%\n• Worst drop: -49% vs -66% for holding\n\nYes, holding made more. I won't hide that. So why use the line? Because of the worst day. Most people don't hold through a 66% drop. They sell at the bottom.\n\nHonest catch: only 50% of its 18 trades won. It's a seatbelt, not an engine. The trend did the work.\n\nWant an indicator that passed my tests? Comment TRADINGVIEW and I'll DM you a free tested indicator + 25 TradingView prompts.\n\nHypothetical backtest, Jan 2015 to Oct 2026, fees included. Past results do not predict future results. Not affiliated with TradingView. Not financial advice.\nVoiceover is AI-generated.\n#nvidia #tradingview #backtesting #trendtrading #aitrading"
+  },
+  {
+    "key": "K09-3D-MACD-BTC",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-09T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b30-k/macd2-01.jpg",
+      "b30-k/macd2-02.jpg",
+      "b30-k/macd2-03.jpg",
+      "b30-k/macd2-04.jpg",
+      "b30-k/macd2-05.jpg",
+      "b30-k/macd2-06.jpg"
+    ],
+    "caption": "Bitcoin. 2 lines. 11 years. +40,770%. 🟠\n\nThe viral MACD bot: the fast line crosses above the slow line: buy. Crosses below: sell. That's the whole bot.\n\nOur own backtest on Bitcoin, Jan 2015 to Nov 2026, $10,000 start, fees included:\n• MACD bot: +40,770%\n• Just holding: +24,319%\n• Worst drop: -51% vs -83%\n\nNow the part most accounts won't show you. Start the same bot in 2020 and holding wins: +660% vs +988%. Same rules. The start date changes everything.\n\nHonest catch: only 42% of its 144 trades won. Lots of small losses, a few giant wins. Most people quit during the losing streaks.\n\nThat's why I test before I trust. Want the free prompt that backtests any idea for you? Comment BACKTEST.\n\nHypothetical backtest, Bitcoin, Jan 2015 to Nov 2026, fees included. Past results do not predict future results. Not financial advice.\n#bitcoin #macd #backtesting #crypto #aitrading"
+  },
+  {
+    "key": "K10-3D-TEAM-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-09T22:00:00Z",
+    "keyword": "TEAM",
+    "media": [
+      "reels/r9-team2.mp4"
+    ],
+    "caption": "Before I buy anything, 6 AI agents fight about it. ⚔️\n\nOne brain falls in love with an idea. Six agents with one job each catch what it misses.\n\nThe team:\n• Macro analyst: rates, oil, the big picture\n• Fundamental analyst: earnings, debt, valuation\n• Technical analyst: trend, levels, momentum\n• Devil's Advocate: argues against you. Every single time\n• Risk manager: can veto anything. Too big, earnings tomorrow, no stop: blocked\n• Portfolio manager: one verdict. Pass, watch, or candidate\n\nYou still make the call. The point is to kill weak ideas before they cost you money.\n\nHonest catch: AI can be wrong, and a good argument is not a guarantee. It's a research team, not a crystal ball.\n\nWant the full 6-agent team? Comment TEAM and I'll DM you the roles, the rules and the setup prompt. Free.\n\nEducational only. It never places a trade. AI can be wrong. Not financial advice. You make every call.\nVoiceover is AI-generated.\n#aitrading #claudeai #stockmarket #investing #tradingtools"
+  },
+  {
+    "key": "K11-3D-SOL200",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-10T01:00:00Z",
+    "keyword": "DOTS",
+    "media": [
+      "b30-k/sol2-01.jpg",
+      "b30-k/sol2-02.jpg",
+      "b30-k/sol2-03.jpg",
+      "b30-k/sol2-04.jpg",
+      "b30-k/sol2-05.jpg",
+      "b30-k/sol2-06.jpg"
+    ],
+    "caption": "One rule beat holding Solana. +12,195% vs +11,253%. 🟣\n\nThe 200-day line rule: price closes above its 200-day average: buy. Closes below: sell.\n\nOur own backtest on Solana, Apr 2020 to Nov 2026, $10,000 start, fees included:\n• 200-day line: +12,195%\n• Just holding: +11,253%\n• Worst drop: -65% vs -96% for holding\n\nThen I tested the same rule on 12 markets, Jan 2020 to Oct 2026. Profitable on all 12 (Nvidia +2,355%, Bitcoin +628%, Netflix +317%). But holding made more on 10 of them.\n\nHonest catch: only 19% of its 27 Solana trades won. Lots of small losses waiting for one big trend. Most people quit before it comes.\n\nWant a free indicator that passed my tests? Comment DOTS and I'll DM you both Milli Dots scripts. Paste them into TradingView in 2 minutes.\n\nHypothetical backtest. Past results do not predict future results. Not affiliated with TradingView. Not financial advice.\n#solana #tradingview #backtesting #crypto #aitrading"
+  },
+  {
+    "key": "K12-3D-VIRAL10-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-10T13:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r9-viral10.mp4"
+    ],
+    "caption": "We tested the viral strategy #10: the RSI(2) dip bot. On Nvidia it won 80% of 64 trades. 🎯\n\nThe rule: price is above its 200-day average, and RSI(2) drops under 10 (a sharp 1-2 day panic): buy. Price closes back above the 5-day average: sell.\n\nWe ran it on Bitcoin, Ethereum, Solana, the S&P 500, Nasdaq, Nvidia, Tesla, Apple, gold, Meta, Netflix and AMD. Daily, Jan 2020 to Oct 2026, $10,000 each, fees included.\n\n• 55% to 80% of trades won\n• Nvidia +194%, AMD +137%, Bitcoin +119%\n• S&P 500: worst drop -8.8% vs -34% for holding\n• Profitable on 10 of 12\n\nHonest catch: it beat simply holding on 0 of 12. Nvidia +194% vs +3,352% for holding. It sits in cash most of the time, so it misses big runs. And it lost money on Solana and Netflix.\n\nA high win rate is not the same as making the most money. Want to test any rule yourself before you trust it? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest, 12 markets, Jan 2020 to Oct 2026, fees included. Past results do not predict future results. Not financial advice. Tested, not trusted.\nVoiceover is AI-generated.\n#rsi #backtesting #tradingstrategy #nvidia #aitrading"
+  },
+  {
+    "key": "K13-3D-VIRAL11-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-10T16:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r9-viral11.mp4"
+    ],
+    "caption": "We tested the viral strategy #11: the Donchian breakout. On Solana it made +20,990%. Holding made +11,253%. 🚀\n\nThe rule: price closes above its highest point of the last 55 days: buy. Closes below the lowest point of the last 20 days: sell. The old turtle-trader style breakout.\n\nSame 12 markets, Jan 2020 to Oct 2026, $10,000 each, fees included:\n• Profitable on all 12\n• Ethereum +1,334%, Bitcoin +539%, Nvidia +385%\n• Smaller worst drop than holding on all 12 (Bitcoin -35% vs -77%)\n• Only 12 to 20 trades per market in almost 7 years\n\nHonest catch: it beat simply holding on only 2 of 12 (Solana and Netflix). The S&P 500 made +24% vs +157% for holding. Breakouts fail a lot in choppy markets.\n\nWant to test any rule yourself before you trust it? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest, 12 markets, Jan 2020 to Oct 2026 (Solana from Apr 2020), fees included. Past results do not predict future results. Not financial advice. Tested, not trusted.\nVoiceover is AI-generated.\n#breakout #backtesting #tradingstrategy #solana #aitrading"
+  },
+  {
+    "key": "K14-3D-SOL200-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-11T01:00:00Z",
+    "keyword": "DOTS",
+    "media": [
+      "reels/r9-sol2.mp4"
+    ],
+    "caption": "One rule beat holding Solana. +12,195% vs +11,253%. 🟣\n\nThe 200-day line rule: price closes above its 200-day average: buy. Closes below: sell.\n\nOur own backtest on Solana, Apr 2020 to Nov 2026, $10,000 start, fees included:\n• 200-day line: +12,195%\n• Just holding: +11,253%\n• Worst drop: -65% vs -96% for holding\n\nThen I tested the same rule on 12 markets, Jan 2020 to Oct 2026. Profitable on all 12 (Nvidia +2,355%, Bitcoin +628%, Netflix +317%). But holding made more on 10 of them.\n\nHonest catch: only 19% of its 27 Solana trades won. Lots of small losses waiting for one big trend. Most people quit before it comes.\n\nWant a free indicator that passed my tests? Comment DOTS and I'll DM you both Milli Dots scripts. Paste them into TradingView in 2 minutes.\n\nHypothetical backtest. Past results do not predict future results. Not affiliated with TradingView. Not financial advice.\nVoiceover is AI-generated.\n#solana #tradingview #backtesting #crypto #aitrading"
   }
 ]
