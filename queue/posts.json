@@ -2945,5 +2945,180 @@
       "reels/r9-sol2.mp4"
     ],
     "caption": "One rule beat holding Solana. +12,195% vs +11,253%. 🟣\n\nThe 200-day line rule: price closes above its 200-day average: buy. Closes below: sell.\n\nOur own backtest on Solana, Apr 2020 to Nov 2026, $10,000 start, fees included:\n• 200-day line: +12,195%\n• Just holding: +11,253%\n• Worst drop: -65% vs -96% for holding\n\nThen I tested the same rule on 12 markets, Jan 2020 to Oct 2026. Profitable on all 12 (Nvidia +2,355%, Bitcoin +628%, Netflix +317%). But holding made more on 10 of them.\n\nHonest catch: only 19% of its 27 Solana trades won. Lots of small losses waiting for one big trend. Most people quit before it comes.\n\nWant a free indicator that passed my tests? Comment DOTS and I'll DM you both Milli Dots scripts. Paste them into TradingView in 2 minutes.\n\nHypothetical backtest. Past results do not predict future results. Not affiliated with TradingView. Not financial advice.\nVoiceover is AI-generated.\n#solana #tradingview #backtesting #crypto #aitrading"
+  },
+  {
+    "key": "L01-3D-VIRAL12-RIBBON",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-10T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b31-l/viral12-01.jpg",
+      "b31-l/viral12-02.jpg",
+      "b31-l/viral12-03.jpg",
+      "b31-l/viral12-04.jpg",
+      "b31-l/viral12-05.jpg",
+      "b31-l/viral12-06.jpg"
+    ],
+    "caption": "We tested the viral strategy #12: the EMA ribbon. On Bitcoin its worst drop was -34%. Holding Bitcoin fell -77%. 📉➡️📈\n\nThe rule: five moving averages (8, 13, 21, 34 and 55-day) all stacked in order, fastest on top: buy. The 8-day drops below the 34-day: sell.\n\nWe ran it on Bitcoin, Ethereum, Solana, the S&P 500, Nasdaq, Nvidia, Tesla, Apple, gold, Meta, Netflix and AMD. Daily, Jan 2020 to Oct 2026, $10,000 each, fees included.\n\n• Profitable on all 12\n• Bitcoin +937% vs +988% for holding, with less than half the worst drop\n• Solana +14,877%, AMD +437%, Nvidia +397%\n• Smaller worst drop than holding on all 12 (S&P 500 -18% vs -34%)\n\nHonest catch: it beat simply holding on only 2 of 12 (Solana and Meta). Nvidia +397% vs +3,352%. And only 36-56% of its trades won.\n\nWant to test any rule yourself before you trust it? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest, 12 markets, Jan 2020 to Oct 2026, fees included. Past results do not predict future results. Not financial advice. Tested, not trusted.\n#ema #backtesting #tradingstrategy #bitcoin #aitrading"
+  },
+  {
+    "key": "L02-3D-TSLA-MACD-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-10T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r10-tsla2.mp4"
+    ],
+    "caption": "Tesla. 2 lines. 11 years. +3,942%. ⚡\n\nThe viral MACD bot: the fast line crosses above the slow line: buy. Crosses below: sell. That's the whole bot.\n\nOur own backtest on Tesla, Jan 2015 to Oct 2026, $10,000 start, fees included:\n• MACD bot: +3,942%\n• Just holding: +2,591%\n• Worst drop: -51% vs -74%\n\nNow the part most accounts won't show you. Same bot on AMD, same years: +3,440% vs +18,806% for just holding. Same rules, different stock, opposite result.\n\nOne win proves nothing. That's why I test every rule on 12 markets and 2 start dates before I trust it.\n\nWant the free prompt that backtests any idea for you? Comment BACKTEST.\n\nHypothetical backtest, Jan 2015 to Oct 2026, fees included. Past results do not predict future results. Not financial advice.\nVoiceover is AI-generated.\n#tesla #macd #backtesting #stocks #aitrading"
+  },
+  {
+    "key": "L03-3D-GOLDPROP",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-11T13:00:00Z",
+    "keyword": "PRACTICE",
+    "media": [
+      "b31-l/goldprop2-01.jpg",
+      "b31-l/goldprop2-02.jpg",
+      "b31-l/goldprop2-03.jpg",
+      "b31-l/goldprop2-04.jpg",
+      "b31-l/goldprop2-05.jpg",
+      "b31-l/goldprop2-06.jpg"
+    ],
+    "caption": "I ran 1,000 practice prop challenges on gold. 99.4% passed. 🥇\n\nHow: I took 48 real-history trades from my Trend Dots indicator on gold (4-hour chart, Jun 2024 to Nov 2026) and reshuffled them 1,000 times through FTMO-style 2-step rules:\n• Step 1: +10%. Step 2: +5%\n• 10% max loss, 5% daily loss\n• 1% risk per trade\n\nResult: 994 passed, 6 failed.\n\nThe real trades behind it: 54% won, +16%, worst drop -4.5%, profit factor 2.08.\n\nHonest catch: it's slow. The median pass took 44 trades, about 2 years at our trade rate. At 2% risk it's about twice as fast, but only 88% passed. Speed costs you.\n\nWant to practice a prop challenge free before you pay a fee? Comment PRACTICE and I'll send you the practice kit and the risk rules.\n\nHypothetical simulation. Trades reshuffled from a backtest. Not affiliated with any prop firm. Not financial advice.\n#propfirm #gold #trading #fundedtrader #aitrading"
+  },
+  {
+    "key": "L04-3D-VIRAL12-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-11T16:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r10-viral12.mp4"
+    ],
+    "caption": "We tested the viral strategy #12: the EMA ribbon. On Bitcoin its worst drop was -34%. Holding Bitcoin fell -77%. 📉➡️📈\n\nThe rule: five moving averages (8, 13, 21, 34 and 55-day) all stacked in order, fastest on top: buy. The 8-day drops below the 34-day: sell.\n\nWe ran it on Bitcoin, Ethereum, Solana, the S&P 500, Nasdaq, Nvidia, Tesla, Apple, gold, Meta, Netflix and AMD. Daily, Jan 2020 to Oct 2026, $10,000 each, fees included.\n\n• Profitable on all 12\n• Bitcoin +937% vs +988% for holding, with less than half the worst drop\n• Solana +14,877%, AMD +437%, Nvidia +397%\n• Smaller worst drop than holding on all 12 (S&P 500 -18% vs -34%)\n\nHonest catch: it beat simply holding on only 2 of 12 (Solana and Meta). Nvidia +397% vs +3,352%. And only 36-56% of its trades won.\n\nWant to test any rule yourself before you trust it? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest, 12 markets, Jan 2020 to Oct 2026, fees included. Past results do not predict future results. Not financial advice. Tested, not trusted.\nVoiceover is AI-generated.\n#ema #backtesting #tradingstrategy #bitcoin #aitrading"
+  },
+  {
+    "key": "L05-3D-NFLX200",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-11T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b31-l/nflx2-01.jpg",
+      "b31-l/nflx2-02.jpg",
+      "b31-l/nflx2-03.jpg",
+      "b31-l/nflx2-04.jpg",
+      "b31-l/nflx2-05.jpg",
+      "b31-l/nflx2-06.jpg"
+    ],
+    "caption": "Netflix. 1 line. It beat holding. +1,481%. 🍿\n\nThe 200-day line rule: price closes above its 200-day average: buy. Closes below: sell.\n\nOur own backtest on Netflix, Jan 2015 to Oct 2026, $10,000 start, fees included:\n• 200-day line: +1,481%\n• Just holding: +1,163%\n• Worst drop: -42% vs -76% for holding\n\nStart in 2020 and it still won: +317% vs +90%.\n\nHonest catch: Netflix is the exception. I tested the same rule on 12 markets from 2020. It was profitable on all 12, but holding made more on 10 of them. Its main job is smaller drops, not bigger gains.\n\nWant to test any rule yourself? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest. Past results do not predict future results. Not affiliated with Netflix. Not financial advice.\n#netflix #backtesting #trendtrading #stocks #aitrading"
+  },
+  {
+    "key": "L06-3D-DESK247-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-11T22:00:00Z",
+    "keyword": "24/7",
+    "media": [
+      "reels/r10-desk2.mp4"
+    ],
+    "caption": "Bitcoin crashed 83%. My 24/7 bot's worst drop: -7%. 🛡️\n\nDesk 24/7 watches the market around the clock and risks just 1% on every trade.\n\nOur own backtest on Bitcoin, Sep 2014 to Nov 2026, fees included:\n• Total: +77%\n• Worst drop: -7%\n• Holding Bitcoin's worst drop: -83%\n\nThen I tested the same rules on 43 markets, 2010 to Oct 2026: profitable on 36, typical worst drop 7-9%.\n\nHonest catch: holding Bitcoin made far more money. I won't hide that. This bot is built for a calm ride, not the biggest number. The real question is whether you could sit through -83%.\n\nWant the 24/7 blueprint? Comment 24/7 and I'll DM you how it works + a 20-minute build prompt. Free.\n\nHypothetical backtest. Past results do not predict future results. Not financial advice. You make every call.\nVoiceover is AI-generated.\n#bitcoin #tradingbot #riskmanagement #crypto #aitrading"
+  },
+  {
+    "key": "L07-3D-ETH200",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-12T01:00:00Z",
+    "keyword": "TRADINGVIEW",
+    "media": [
+      "b31-l/eth2-01.jpg",
+      "b31-l/eth2-02.jpg",
+      "b31-l/eth2-03.jpg",
+      "b31-l/eth2-04.jpg",
+      "b31-l/eth2-05.jpg",
+      "b31-l/eth2-06.jpg"
+    ],
+    "caption": "Ethereum. 1 line. 23 trades. +1,688%. 💎\n\nThe 200-day line rule: price closes above its 200-day average: buy. Closes below: sell.\n\nOur own backtest on Ethereum, Nov 2017 to Nov 2026, $10,000 start, fees included:\n• 200-day line: +1,688%\n• Just holding: +637%\n• Worst drop: -71% vs -94% for holding\n\nHonest catch: -71% is still a brutal drop. And 65% of the trades lost. Only 8 of 23 won. A few big trends paid for everything, and most people quit during the losing streaks.\n\nWant an indicator that passed my tests? Comment TRADINGVIEW and I'll DM you a free tested indicator + 25 TradingView prompts.\n\nHypothetical backtest, Nov 2017 to Nov 2026, fees included. Past results do not predict future results. Not affiliated with TradingView. Not financial advice.\n#ethereum #crypto #tradingview #backtesting #aitrading"
+  },
+  {
+    "key": "L08-3D-ANALYST",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-12T13:00:00Z",
+    "keyword": "TRADINGVIEW",
+    "media": [
+      "b31-l/analyst2-01.jpg",
+      "b31-l/analyst2-02.jpg",
+      "b31-l/analyst2-03.jpg",
+      "b31-l/analyst2-04.jpg",
+      "b31-l/analyst2-05.jpg",
+      "b31-l/analyst2-06.jpg"
+    ],
+    "caption": "My AI chart analyst was profitable on 38 of 43 markets. 📊\n\nHow it works: a TradingView alert fires, the AI checks the setup against its rules, and you get a verdict and the reason why. It never places a trade.\n\nOur own backtest of its rules, 2010 to Oct 2026:\n• Profitable on 38 of 43 markets\n• Typical worst drop: 7-9%\n• 5 markets lost money. I count those too\n\nHonest catch: the total gains are small, and it did not beat simply holding the S&P 500. It's a filter that keeps you out of bad setups, not a money printer.\n\nWant the TradingView + Claude blueprint? Comment TRADINGVIEW and I'll DM you a free tested indicator + 25 TradingView prompts.\n\nHypothetical backtest. AI can be wrong. Not affiliated with TradingView. Not financial advice. You make every call.\n#tradingview #claudeai #aitrading #stockmarket #trading"
+  },
+  {
+    "key": "L09-3D-GOLDPROP-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-12T16:00:00Z",
+    "keyword": "PRACTICE",
+    "media": [
+      "reels/r10-goldprop2.mp4"
+    ],
+    "caption": "I ran 1,000 practice prop challenges on gold. 99.4% passed. 🥇\n\nHow: I took 48 real-history trades from my Trend Dots indicator on gold (4-hour chart, Jun 2024 to Nov 2026) and reshuffled them 1,000 times through FTMO-style 2-step rules:\n• Step 1: +10%. Step 2: +5%\n• 10% max loss, 5% daily loss\n• 1% risk per trade\n\nResult: 994 passed, 6 failed.\n\nThe real trades behind it: 54% won, +16%, worst drop -4.5%, profit factor 2.08.\n\nHonest catch: it's slow. The median pass took 44 trades, about 2 years at our trade rate. At 2% risk it's about twice as fast, but only 88% passed. Speed costs you.\n\nWant to practice a prop challenge free before you pay a fee? Comment PRACTICE and I'll send you the practice kit and the risk rules.\n\nHypothetical simulation. Trades reshuffled from a backtest. Not affiliated with any prop firm. Not financial advice.\nVoiceover is AI-generated.\n#propfirm #gold #trading #fundedtrader #aitrading"
+  },
+  {
+    "key": "L10-3D-TSLA-MACD",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-12T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b31-l/tsla2-01.jpg",
+      "b31-l/tsla2-02.jpg",
+      "b31-l/tsla2-03.jpg",
+      "b31-l/tsla2-04.jpg",
+      "b31-l/tsla2-05.jpg",
+      "b31-l/tsla2-06.jpg"
+    ],
+    "caption": "Tesla. 2 lines. 11 years. +3,942%. ⚡\n\nThe viral MACD bot: the fast line crosses above the slow line: buy. Crosses below: sell. That's the whole bot.\n\nOur own backtest on Tesla, Jan 2015 to Oct 2026, $10,000 start, fees included:\n• MACD bot: +3,942%\n• Just holding: +2,591%\n• Worst drop: -51% vs -74%\n\nNow the part most accounts won't show you. Same bot on AMD, same years: +3,440% vs +18,806% for just holding. Same rules, different stock, opposite result.\n\nOne win proves nothing. That's why I test every rule on 12 markets and 2 start dates before I trust it.\n\nWant the free prompt that backtests any idea for you? Comment BACKTEST.\n\nHypothetical backtest, Jan 2015 to Oct 2026, fees included. Past results do not predict future results. Not financial advice.\n#tesla #macd #backtesting #stocks #aitrading"
+  },
+  {
+    "key": "L11-3D-NFLX200-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-12T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r10-nflx2.mp4"
+    ],
+    "caption": "Netflix. 1 line. It beat holding. +1,481%. 🍿\n\nThe 200-day line rule: price closes above its 200-day average: buy. Closes below: sell.\n\nOur own backtest on Netflix, Jan 2015 to Oct 2026, $10,000 start, fees included:\n• 200-day line: +1,481%\n• Just holding: +1,163%\n• Worst drop: -42% vs -76% for holding\n\nStart in 2020 and it still won: +317% vs +90%.\n\nHonest catch: Netflix is the exception. I tested the same rule on 12 markets from 2020. It was profitable on all 12, but holding made more on 10 of them. Its main job is smaller drops, not bigger gains.\n\nWant to test any rule yourself? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest. Past results do not predict future results. Not affiliated with Netflix. Not financial advice.\nVoiceover is AI-generated.\n#netflix #backtesting #trendtrading #stocks #aitrading"
+  },
+  {
+    "key": "L12-3D-DESK247",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-13T01:00:00Z",
+    "keyword": "24/7",
+    "media": [
+      "b31-l/desk2-01.jpg",
+      "b31-l/desk2-02.jpg",
+      "b31-l/desk2-03.jpg",
+      "b31-l/desk2-04.jpg",
+      "b31-l/desk2-05.jpg",
+      "b31-l/desk2-06.jpg"
+    ],
+    "caption": "Bitcoin crashed 83%. My 24/7 bot's worst drop: -7%. 🛡️\n\nDesk 24/7 watches the market around the clock and risks just 1% on every trade.\n\nOur own backtest on Bitcoin, Sep 2014 to Nov 2026, fees included:\n• Total: +77%\n• Worst drop: -7%\n• Holding Bitcoin's worst drop: -83%\n\nThen I tested the same rules on 43 markets, 2010 to Oct 2026: profitable on 36, typical worst drop 7-9%.\n\nHonest catch: holding Bitcoin made far more money. I won't hide that. This bot is built for a calm ride, not the biggest number. The real question is whether you could sit through -83%.\n\nWant the 24/7 blueprint? Comment 24/7 and I'll DM you how it works + a 20-minute build prompt. Free.\n\nHypothetical backtest. Past results do not predict future results. Not financial advice. You make every call.\n#bitcoin #tradingbot #riskmanagement #crypto #aitrading"
+  },
+  {
+    "key": "L13-3D-ETH200-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-13T13:00:00Z",
+    "keyword": "TRADINGVIEW",
+    "media": [
+      "reels/r10-eth2.mp4"
+    ],
+    "caption": "Ethereum. 1 line. 23 trades. +1,688%. 💎\n\nThe 200-day line rule: price closes above its 200-day average: buy. Closes below: sell.\n\nOur own backtest on Ethereum, Nov 2017 to Nov 2026, $10,000 start, fees included:\n• 200-day line: +1,688%\n• Just holding: +637%\n• Worst drop: -71% vs -94% for holding\n\nHonest catch: -71% is still a brutal drop. And 65% of the trades lost. Only 8 of 23 won. A few big trends paid for everything, and most people quit during the losing streaks.\n\nWant an indicator that passed my tests? Comment TRADINGVIEW and I'll DM you a free tested indicator + 25 TradingView prompts.\n\nHypothetical backtest, Nov 2017 to Nov 2026, fees included. Past results do not predict future results. Not affiliated with TradingView. Not financial advice.\nVoiceover is AI-generated.\n#ethereum #crypto #tradingview #backtesting #aitrading"
+  },
+  {
+    "key": "L14-3D-ANALYST-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-13T16:00:00Z",
+    "keyword": "TRADINGVIEW",
+    "media": [
+      "reels/r10-analyst2.mp4"
+    ],
+    "caption": "My AI chart analyst was profitable on 38 of 43 markets. 📊\n\nHow it works: a TradingView alert fires, the AI checks the setup against its rules, and you get a verdict and the reason why. It never places a trade.\n\nOur own backtest of its rules, 2010 to Oct 2026:\n• Profitable on 38 of 43 markets\n• Typical worst drop: 7-9%\n• 5 markets lost money. I count those too\n\nHonest catch: the total gains are small, and it did not beat simply holding the S&P 500. It's a filter that keeps you out of bad setups, not a money printer.\n\nWant the TradingView + Claude blueprint? Comment TRADINGVIEW and I'll DM you a free tested indicator + 25 TradingView prompts.\n\nHypothetical backtest. AI can be wrong. Not affiliated with TradingView. Not financial advice. You make every call.\nVoiceover is AI-generated.\n#tradingview #claudeai #aitrading #stockmarket #trading"
   }
 ]
