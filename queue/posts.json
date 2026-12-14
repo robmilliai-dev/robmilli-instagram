@@ -3547,5 +3547,20 @@
       "b40-new/chart-3.jpg"
     ],
     "caption": "Every trade the viral Ichimoku cloud made on Meta. 📈\n\nThe rule: close above the cloud with the fast line over the slow line: buy. Close below the cloud: sell.\n\nJan 2020 to Oct 2026, $10,000 start:\n• Ichimoku: +319%\n• Just holding Meta: +200%\n• 16 trades, 9 lost\n• Worst drop -33% (holding: -77%)\n• Biggest single loss: about -9%\n\nSo how did it win while losing most trades? One trade sat through the whole 2023 run: about +133% from Jan to Oct 2023. That's trend following: lose small, often. Win big, rarely.\n\nCareful: on 9 of the 12 markets I tested, just holding made more.\n\nWant every trade for any strategy? Comment BACKTEST and I'll DM you the free prompt.\n\nDaily rules, weekly candles shown, single-trade % before fees. Our own hypothetical backtests, daily charts, $10,000 start, fees included. Past results do not predict future results. Not financial advice. Not affiliated with Meta.\n#ichimoku #meta #backtesting #tradingview #stocks"
+  },
+  {
+    "key": "M01R-3D-VIRAL13-SAR",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-19T13:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b32-m/viral13-01.jpg",
+      "b32-m/viral13-02.jpg",
+      "b32-m/viral13-03.jpg",
+      "b32-m/viral13-04.jpg",
+      "b32-m/viral13-05.jpg",
+      "b32-m/viral13-06.jpg"
+    ],
+    "caption": "We tested the viral strategy #13: the Parabolic SAR on Bitcoin. 104 trades. Holding still won. 🔍\n\nThe rule: the SAR dots flip below price: buy. They flip above price: sell. It's always either in or out.\n\nWe ran it on Bitcoin, Ethereum, Solana, the S&P 500, Nasdaq, Nvidia, Tesla, Apple, gold, Meta, Netflix and AMD. Daily, Jan 2020 to Oct 2026, $10,000 each, fees included.\n\nOn Bitcoin:\n• +82% vs +988% for just holding\n• 104 trades, only 37% won\n• Worst drop -75%. Holding: -77%. Barely any protection.\n\nWhere it worked:\n• Tesla +1,352% vs +1,313% holding\n• Netflix +150% vs +90%\n• Nvidia +955% (holding made +3,352%)\n\nThe scorecard: profitable on 11 of 12, beat holding on only 3, and Meta lost 11%. In choppy markets it flips in and out and the fees eat it alive. My verdict: skip it.\n\nWant to test any rule yourself before you trust it? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest, 12 markets, Jan 2020 to Oct 2026, fees included. Past results do not predict future results. Not financial advice. Tested, not trusted.\n#parabolicsar #backtesting #tradingstrategy #bitcoin #aitrading"
   }
 ]
