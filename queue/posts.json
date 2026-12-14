@@ -3174,7 +3174,8 @@
       "b32-m/prop4h2-05.jpg",
       "b32-m/prop4h2-06.jpg"
     ],
-    "caption": "One indicator. 24 practice prop challenges. 18 passed. 🏁\n\nThe setup:\n• FTMO-style rules: hit the profit target without breaking the max loss or daily loss limit\n• Milli Trend Dots on the 4-hour chart\n• 4 markets: gold, Bitcoin, Ethereum and Nasdaq (QQQ)\n• 1% risk per trade, every trade\n• 24 challenges, each starting on a different date, Dec 2024 to now\n\nThe result:\n• 18 passed\n• 3 blew up\n• 3 still running\n• Median time to pass: 2.5 months\n\nI show you the 3 that blew up too. This is a simulation, not a promise. Real fills, real nerves and real firm rules can be worse.\n\nSmall risk, a tested rule, patience. Never raise risk to catch up.\n\nWant the playbook, the free indicator and the daily checklist? Comment PROP.\n\nSimulated, hypothetical results, 4H, Dec 2024 to now, 1% risk. Not affiliated with any prop firm. Not financial advice.\n#propfirm #fundedtrader #ftmo #tradingview #trading"
+    "caption": "One indicator. 24 practice prop challenges. 18 passed. 🏁\n\nThe setup:\n• FTMO-style rules: hit the profit target without breaking the max loss or daily loss limit\n• Milli Trend Dots on the 4-hour chart\n• 4 markets: gold, Bitcoin, Ethereum and Nasdaq (QQQ)\n• 1% risk per trade, every trade\n• 24 challenges, each starting on a different date, Dec 2024 to now\n\nThe result:\n• 18 passed\n• 3 blew up\n• 3 still running\n• Median time to pass: 2.5 months\n\nI show you the 3 that blew up too. This is a simulation, not a promise. Real fills, real nerves and real firm rules can be worse.\n\nSmall risk, a tested rule, patience. Never raise risk to catch up.\n\nWant the playbook, the free indicator and the daily checklist? Comment PROP.\n\nSimulated, hypothetical results, 4H, Dec 2024 to now, 1% risk. Not affiliated with any prop firm. Not financial advice.\n#propfirm #fundedtrader #ftmo #tradingview #trading",
+    "cancelled": true
   },
   {
     "key": "M05-3D-VIRAL13-REEL",
@@ -3241,7 +3242,8 @@
       "b32-m/qqqdip2-05.jpg",
       "b32-m/qqqdip2-06.jpg"
     ],
-    "caption": "The Nasdaq fell 35%. My dip bot's worst drop: -13%. 📉🛡️\n\n62 of 78 trades won (80%). Profit factor 2.31. Total +82%.\n\nIt only buys real dips:\n• The Nasdaq (QQQ) is above its 200-day average (uptrend only)\n• A big 2-day drop (RSI(2) under 20)\n• It closed near the low of the day\nThen it buys the next open, and sells after the bounce, after 10 days, or at a hard stop.\n\nSettings picked on 2010-2019 only, then locked and run on 2020 to 2026, years they never saw.\n\nHonest catch: just holding QQQ made more, +235%. I tested 22 markets: index funds worked, and on Bitcoin it lost money. It's an index tool.\n\nWant the rules and the free TradingView script? Comment DIP.\n\nHypothetical backtest, QQQ daily, settings frozen on 2010-2019, graded on Jan 2020 to Oct 2026, costs included. Not financial advice. Not affiliated with TradingView.\n#nasdaq #qqq #backtesting #tradingstrategy #buythedip"
+    "caption": "The Nasdaq fell 35%. My dip bot's worst drop: -13%. 📉🛡️\n\n62 of 78 trades won (80%). Profit factor 2.31. Total +82%.\n\nIt only buys real dips:\n• The Nasdaq (QQQ) is above its 200-day average (uptrend only)\n• A big 2-day drop (RSI(2) under 20)\n• It closed near the low of the day\nThen it buys the next open, and sells after the bounce, after 10 days, or at a hard stop.\n\nSettings picked on 2010-2019 only, then locked and run on 2020 to 2026, years they never saw.\n\nHonest catch: just holding QQQ made more, +235%. I tested 22 markets: index funds worked, and on Bitcoin it lost money. It's an index tool.\n\nWant the rules and the free TradingView script? Comment DIP.\n\nHypothetical backtest, QQQ daily, settings frozen on 2010-2019, graded on Jan 2020 to Oct 2026, costs included. Not financial advice. Not affiliated with TradingView.\n#nasdaq #qqq #backtesting #tradingstrategy #buythedip",
+    "cancelled": true
   },
   {
     "key": "M10-3D-VIRAL14-REEL",
@@ -3312,7 +3314,8 @@
       "b33-n/terminal2-05.jpg",
       "b33-n/terminal2-06.jpg"
     ],
-    "caption": "I built a free market terminal. $0 a year. 💻\n\nIt runs on OpenBB, free open-source software that pulls real market data straight to your computer.\n\nHere's why that matters. Ask AI about the market with no data and it guesses. Sometimes it makes numbers up.\n\nHand it a file of real prices and it can't guess. Claude writes your market brief using only the numbers in your file.\n\n• Install OpenBB: 5 minutes\n• Pull real prices: 5 minutes\n• Claude writes the brief from your data\n\nHonest catch: it's not a Bloomberg. No live news desk, no chat. But for real prices and a brief you can check, it costs nothing.\n\nCheck one number every time. That's the difference between a toy and a tool.\n\nWant the free setup? Comment TERMINAL and I'll DM you the 10-minute guide. Copy, paste, done.\n\nEducational only. Not affiliated with Bloomberg or OpenBB. Not financial advice.\n#stockmarket #trading #aitrading #python #investing"
+    "caption": "I built a free market terminal. $0 a year. 💻\n\nIt runs on OpenBB, free open-source software that pulls real market data straight to your computer.\n\nHere's why that matters. Ask AI about the market with no data and it guesses. Sometimes it makes numbers up.\n\nHand it a file of real prices and it can't guess. Claude writes your market brief using only the numbers in your file.\n\n• Install OpenBB: 5 minutes\n• Pull real prices: 5 minutes\n• Claude writes the brief from your data\n\nHonest catch: it's not a Bloomberg. No live news desk, no chat. But for real prices and a brief you can check, it costs nothing.\n\nCheck one number every time. That's the difference between a toy and a tool.\n\nWant the free setup? Comment TERMINAL and I'll DM you the 10-minute guide. Copy, paste, done.\n\nEducational only. Not affiliated with Bloomberg or OpenBB. Not financial advice.\n#stockmarket #trading #aitrading #python #investing",
+    "cancelled": true
   },
   {
     "key": "N02-3D-VIRAL15-STOCH",
@@ -3369,7 +3372,8 @@
       "b33-n/ethmacd2-05.jpg",
       "b33-n/ethmacd2-06.jpg"
     ],
-    "caption": "2 lines beat holding Ethereum for 9 years. +989%. 📈\n\nThe whole bot is 2 lines:\n• Fast line crosses above slow line: buy\n• Crosses below: sell\n\n$10,000 start, Nov 2017 to Nov 2026, fees included, our own hypothetical backtest:\n• MACD bot: +989% (worst drop -72%)\n• Just holding Ethereum: +637% (worst drop -94%)\n\nWhat the viral posts leave out:\n• Only 38% of its 118 trades won. Worst single trade: -29%.\n• Same bot on AMD (2015 to 2026): +3,440%. Holding AMD: +18,806%.\n\nOne win proves nothing. That's why I test every viral bot on 12 markets before I tell you anything.\n\nWant to test any strategy yourself? Comment BACKTEST and I'll DM you the free prompt that backtests any idea for you.\n\nHypothetical backtest, not real trades. Past results do not predict future results. Not financial advice.\n#ethereum #macd #tradingbot #backtesting #crypto"
+    "caption": "2 lines beat holding Ethereum for 9 years. +989%. 📈\n\nThe whole bot is 2 lines:\n• Fast line crosses above slow line: buy\n• Crosses below: sell\n\n$10,000 start, Nov 2017 to Nov 2026, fees included, our own hypothetical backtest:\n• MACD bot: +989% (worst drop -72%)\n• Just holding Ethereum: +637% (worst drop -94%)\n\nWhat the viral posts leave out:\n• Only 38% of its 118 trades won. Worst single trade: -29%.\n• Same bot on AMD (2015 to 2026): +3,440%. Holding AMD: +18,806%.\n\nOne win proves nothing. That's why I test every viral bot on 12 markets before I tell you anything.\n\nWant to test any strategy yourself? Comment BACKTEST and I'll DM you the free prompt that backtests any idea for you.\n\nHypothetical backtest, not real trades. Past results do not predict future results. Not financial advice.\n#ethereum #macd #tradingbot #backtesting #crypto",
+    "cancelled": true
   },
   {
     "key": "N06-3D-VIRAL15-REEL",
@@ -3420,7 +3424,8 @@
       "b33-n/jarvis2-05.jpg",
       "b33-n/jarvis2-06.jpg"
     ],
-    "caption": "Text your AI 2 words every morning: \"Brief me.\" 🤖\n\nYou've got 12 tabs open and you still miss the one thing that mattered today.\n\nSo here's how it works. You text it like a friend:\n• \"Brief me.\"\n• \"How's NVDA?\"\n• \"Which of my positions is closest to its stop?\"\n\nIt looks up the real numbers on the web. Every number gets a source and a date. Rule #1: never guess.\n\nThen it answers first, in one line. Then the proof. Then the risk.\n\nHonest catch: AI can be wrong. Check one number against your own chart the first few times. And it never tells you to buy or sell. You decide.\n\nWant your own? Comment JARVIS and I'll DM you the free version. Running in 10 minutes, no code.\n\nEducational tool. It never places a trade. Not financial advice.\n#aitrading #claudeai #stockmarket #tradingtools #ai"
+    "caption": "Text your AI 2 words every morning: \"Brief me.\" 🤖\n\nYou've got 12 tabs open and you still miss the one thing that mattered today.\n\nSo here's how it works. You text it like a friend:\n• \"Brief me.\"\n• \"How's NVDA?\"\n• \"Which of my positions is closest to its stop?\"\n\nIt looks up the real numbers on the web. Every number gets a source and a date. Rule #1: never guess.\n\nThen it answers first, in one line. Then the proof. Then the risk.\n\nHonest catch: AI can be wrong. Check one number against your own chart the first few times. And it never tells you to buy or sell. You decide.\n\nWant your own? Comment JARVIS and I'll DM you the free version. Running in 10 minutes, no code.\n\nEducational tool. It never places a trade. Not financial advice.\n#aitrading #claudeai #stockmarket #tradingtools #ai",
+    "cancelled": true
   },
   {
     "key": "N10-3D-TERMINAL-REEL",
@@ -3455,7 +3460,8 @@
       "b33-n/legends2-05.jpg",
       "b33-n/legends2-06.jpg"
     ],
-    "caption": "Buffett. Lynch. Dalio. Soros. Simons. 1 testable rule each. 🏛️\n\nQuotes don't trade. Rules do.\n\n• Buffett: great companies at a fair price (high return on equity, low debt, P/E under 25)\n• Lynch: fast growth that's still cheap (PEG under 1)\n• Dalio: spread the risk across stocks, bonds, gold and commodities\n• Soros: ride the wave while the last 6 months are up\n• Simons: in a long-term uptrend, buy the short, sharp dips\n\nA rule doesn't get scared. It doesn't get greedy. And you can test it before you risk a dollar.\n\nHonest catch: these are simple teaching models inspired by their public ideas, not their real strategies. And a rule that only works on the years you tuned it on is a fake rule. Test it on years it never saw.\n\nWant all 5 rules + a prompt that turns YOUR idea into one? Comment LEGENDS.\n\nEducational only. No endorsement by any investor named. Not financial advice.\n#warrenbuffett #investing #algotrading #backtesting #stockmarket"
+    "caption": "Buffett. Lynch. Dalio. Soros. Simons. 1 testable rule each. 🏛️\n\nQuotes don't trade. Rules do.\n\n• Buffett: great companies at a fair price (high return on equity, low debt, P/E under 25)\n• Lynch: fast growth that's still cheap (PEG under 1)\n• Dalio: spread the risk across stocks, bonds, gold and commodities\n• Soros: ride the wave while the last 6 months are up\n• Simons: in a long-term uptrend, buy the short, sharp dips\n\nA rule doesn't get scared. It doesn't get greedy. And you can test it before you risk a dollar.\n\nHonest catch: these are simple teaching models inspired by their public ideas, not their real strategies. And a rule that only works on the years you tuned it on is a fake rule. Test it on years it never saw.\n\nWant all 5 rules + a prompt that turns YOUR idea into one? Comment LEGENDS.\n\nEducational only. No endorsement by any investor named. Not financial advice.\n#warrenbuffett #investing #algotrading #backtesting #stockmarket",
+    "cancelled": true
   },
   {
     "key": "N13-3D-ETHMACD-REEL",
@@ -3562,5 +3568,95 @@
       "b32-m/viral13-06.jpg"
     ],
     "caption": "We tested the viral strategy #13: the Parabolic SAR on Bitcoin. 104 trades. Holding still won. 🔍\n\nThe rule: the SAR dots flip below price: buy. They flip above price: sell. It's always either in or out.\n\nWe ran it on Bitcoin, Ethereum, Solana, the S&P 500, Nasdaq, Nvidia, Tesla, Apple, gold, Meta, Netflix and AMD. Daily, Jan 2020 to Oct 2026, $10,000 each, fees included.\n\nOn Bitcoin:\n• +82% vs +988% for just holding\n• 104 trades, only 37% won\n• Worst drop -75%. Holding: -77%. Barely any protection.\n\nWhere it worked:\n• Tesla +1,352% vs +1,313% holding\n• Netflix +150% vs +90%\n• Nvidia +955% (holding made +3,352%)\n\nThe scorecard: profitable on 11 of 12, beat holding on only 3, and Meta lost 11%. In choppy markets it flips in and out and the fees eat it alive. My verdict: skip it.\n\nWant to test any rule yourself before you trust it? Comment BACKTEST and I'll DM you the free prompt.\n\nHypothetical backtest, 12 markets, Jan 2020 to Oct 2026, fees included. Past results do not predict future results. Not financial advice. Tested, not trusted.\n#parabolicsar #backtesting #tradingstrategy #bitcoin #aitrading"
+  },
+  {
+    "key": "F01-FACE-PROP4H",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-14T13:00:00Z",
+    "keyword": "PROP",
+    "media": [
+      "b41-face/prop4h2-01.jpg",
+      "b32-m/prop4h2-02.jpg",
+      "b32-m/prop4h2-03.jpg",
+      "b32-m/prop4h2-04.jpg",
+      "b32-m/prop4h2-05.jpg",
+      "b32-m/prop4h2-06.jpg"
+    ],
+    "caption": "One indicator. 24 practice prop challenges. 18 passed. 🏁\n\nThe setup:\n• FTMO-style rules: hit the profit target without breaking the max loss or daily loss limit\n• Milli Trend Dots on the 4-hour chart\n• 4 markets: gold, Bitcoin, Ethereum and Nasdaq (QQQ)\n• 1% risk per trade, every trade\n• 24 challenges, each starting on a different date, Dec 2024 to now\n\nThe result:\n• 18 passed\n• 3 blew up\n• 3 still running\n• Median time to pass: 2.5 months\n\nI show you the 3 that blew up too. This is a simulation, not a promise. Real fills, real nerves and real firm rules can be worse.\n\nSmall risk, a tested rule, patience. Never raise risk to catch up.\n\nWant the playbook, the free indicator and the daily checklist? Comment PROP.\n\nSimulated, hypothetical results, 4H, Dec 2024 to now, 1% risk. Not affiliated with any prop firm. Not financial advice.\n#propfirm #fundedtrader #ftmo #tradingview #trading"
+  },
+  {
+    "key": "F02-FACE-QQQDIP",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-15T13:00:00Z",
+    "keyword": "DIP",
+    "media": [
+      "b41-face/qqqdip2-01.jpg",
+      "b32-m/qqqdip2-02.jpg",
+      "b32-m/qqqdip2-03.jpg",
+      "b32-m/qqqdip2-04.jpg",
+      "b32-m/qqqdip2-05.jpg",
+      "b32-m/qqqdip2-06.jpg"
+    ],
+    "caption": "The Nasdaq fell 35%. My dip bot's worst drop: -13%. 📉🛡️\n\n62 of 78 trades won (80%). Profit factor 2.31. Total +82%.\n\nIt only buys real dips:\n• The Nasdaq (QQQ) is above its 200-day average (uptrend only)\n• A big 2-day drop (RSI(2) under 20)\n• It closed near the low of the day\nThen it buys the next open, and sells after the bounce, after 10 days, or at a hard stop.\n\nSettings picked on 2010-2019 only, then locked and run on 2020 to 2026, years they never saw.\n\nHonest catch: just holding QQQ made more, +235%. I tested 22 markets: index funds worked, and on Bitcoin it lost money. It's an index tool.\n\nWant the rules and the free TradingView script? Comment DIP.\n\nHypothetical backtest, QQQ daily, settings frozen on 2010-2019, graded on Jan 2020 to Oct 2026, costs included. Not financial advice. Not affiliated with TradingView.\n#nasdaq #qqq #backtesting #tradingstrategy #buythedip"
+  },
+  {
+    "key": "F03-FACE-TERMINAL",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-16T01:00:00Z",
+    "keyword": "TERMINAL",
+    "media": [
+      "b41-face/terminal2-01.jpg",
+      "b33-n/terminal2-02.jpg",
+      "b33-n/terminal2-03.jpg",
+      "b33-n/terminal2-04.jpg",
+      "b33-n/terminal2-05.jpg",
+      "b33-n/terminal2-06.jpg"
+    ],
+    "caption": "I built a free market terminal. $0 a year. 💻\n\nIt runs on OpenBB, free open-source software that pulls real market data straight to your computer.\n\nHere's why that matters. Ask AI about the market with no data and it guesses. Sometimes it makes numbers up.\n\nHand it a file of real prices and it can't guess. Claude writes your market brief using only the numbers in your file.\n\n• Install OpenBB: 5 minutes\n• Pull real prices: 5 minutes\n• Claude writes the brief from your data\n\nHonest catch: it's not a Bloomberg. No live news desk, no chat. But for real prices and a brief you can check, it costs nothing.\n\nCheck one number every time. That's the difference between a toy and a tool.\n\nWant the free setup? Comment TERMINAL and I'll DM you the 10-minute guide. Copy, paste, done.\n\nEducational only. Not affiliated with Bloomberg or OpenBB. Not financial advice.\n#stockmarket #trading #aitrading #python #investing"
+  },
+  {
+    "key": "F04-FACE-ETHMACD",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-17T13:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b41-face/ethmacd2-01.jpg",
+      "b33-n/ethmacd2-02.jpg",
+      "b33-n/ethmacd2-03.jpg",
+      "b33-n/ethmacd2-04.jpg",
+      "b33-n/ethmacd2-05.jpg",
+      "b33-n/ethmacd2-06.jpg"
+    ],
+    "caption": "2 lines beat holding Ethereum for 9 years. +989%. 📈\n\nThe whole bot is 2 lines:\n• Fast line crosses above slow line: buy\n• Crosses below: sell\n\n$10,000 start, Nov 2017 to Nov 2026, fees included, our own hypothetical backtest:\n• MACD bot: +989% (worst drop -72%)\n• Just holding Ethereum: +637% (worst drop -94%)\n\nWhat the viral posts leave out:\n• Only 38% of its 118 trades won. Worst single trade: -29%.\n• Same bot on AMD (2015 to 2026): +3,440%. Holding AMD: +18,806%.\n\nOne win proves nothing. That's why I test every viral bot on 12 markets before I tell you anything.\n\nWant to test any strategy yourself? Comment BACKTEST and I'll DM you the free prompt that backtests any idea for you.\n\nHypothetical backtest, not real trades. Past results do not predict future results. Not financial advice.\n#ethereum #macd #tradingbot #backtesting #crypto"
+  },
+  {
+    "key": "F05-FACE-JARVIS",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-18T01:00:00Z",
+    "keyword": "JARVIS",
+    "media": [
+      "b41-face/jarvis2-01.jpg",
+      "b33-n/jarvis2-02.jpg",
+      "b33-n/jarvis2-03.jpg",
+      "b33-n/jarvis2-04.jpg",
+      "b33-n/jarvis2-05.jpg",
+      "b33-n/jarvis2-06.jpg"
+    ],
+    "caption": "Text your AI 2 words every morning: \"Brief me.\" 🤖\n\nYou've got 12 tabs open and you still miss the one thing that mattered today.\n\nSo here's how it works. You text it like a friend:\n• \"Brief me.\"\n• \"How's NVDA?\"\n• \"Which of my positions is closest to its stop?\"\n\nIt looks up the real numbers on the web. Every number gets a source and a date. Rule #1: never guess.\n\nThen it answers first, in one line. Then the proof. Then the risk.\n\nHonest catch: AI can be wrong. Check one number against your own chart the first few times. And it never tells you to buy or sell. You decide.\n\nWant your own? Comment JARVIS and I'll DM you the free version. Running in 10 minutes, no code.\n\nEducational tool. It never places a trade. Not financial advice.\n#aitrading #claudeai #stockmarket #tradingtools #ai"
+  },
+  {
+    "key": "F06-FACE-LEGENDS",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-18T19:00:00Z",
+    "keyword": "LEGENDS",
+    "media": [
+      "b41-face/legends2-01.jpg",
+      "b33-n/legends2-02.jpg",
+      "b33-n/legends2-03.jpg",
+      "b33-n/legends2-04.jpg",
+      "b33-n/legends2-05.jpg",
+      "b33-n/legends2-06.jpg"
+    ],
+    "caption": "Buffett. Lynch. Dalio. Soros. Simons. 1 testable rule each. 🏛️\n\nQuotes don't trade. Rules do.\n\n• Buffett: great companies at a fair price (high return on equity, low debt, P/E under 25)\n• Lynch: fast growth that's still cheap (PEG under 1)\n• Dalio: spread the risk across stocks, bonds, gold and commodities\n• Soros: ride the wave while the last 6 months are up\n• Simons: in a long-term uptrend, buy the short, sharp dips\n\nA rule doesn't get scared. It doesn't get greedy. And you can test it before you risk a dollar.\n\nHonest catch: these are simple teaching models inspired by their public ideas, not their real strategies. And a rule that only works on the years you tuned it on is a fake rule. Test it on years it never saw.\n\nWant all 5 rules + a prompt that turns YOUR idea into one? Comment LEGENDS.\n\nEducational only. No endorsement by any investor named. Not financial advice.\n#warrenbuffett #investing #algotrading #backtesting #stockmarket"
   }
 ]
