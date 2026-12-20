@@ -8,3 +8,8 @@ milli-ai.com reads `issues.json` + `issues/*.md` from this folder at runtime (ra
 - Web: https://milli-ai.com/api/newsletter/issues/<slug> and /api/newsletter/archive. Sign-up page: https://milli-ai.com/newsletter.html
 - Kill switch: env NEWSLETTER_ENABLED=false. To pull an issue before it sends, move its sendAt into the future or delete its entry.
 - Rules: real, dated, sourced news only. Bot on Trial numbers only from backtests/VERIFIED-STATS.md.
+
+## HARD RULES (Rob, Dec 19-20, 2026) - these override any older issue or prompt
+- NEVER compare to holding: no "buy-and-hold", "beat holding", "than holding", "vs holding" or hold curves, anywhere in an issue.
+- Bot on Trial uses the 3 tests and verdicts in /mnt/project-files/instagram/pipeline/3d/BOT-ON-TRIAL.md (profitable 10+/12; worst drop shallower than -40% on 8+/12; no trade lost more than 25% on 10+/12). Use the verdict listed there.
+- Before committing an issue, grep it for "hold" and rewrite any comparison.

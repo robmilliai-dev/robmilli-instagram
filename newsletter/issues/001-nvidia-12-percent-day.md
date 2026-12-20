@@ -27,12 +27,12 @@ The fix is a rule that only buys once price proves itself and always has an exit
 The 3 tests every defendant faces:
 
 - **Made money?** 12 of 12 markets. PASS.
-- **Beat just holding?** 3 of 12 (Ethereum, Solana, Meta). The bar is 3. PASS.
-- **Smaller worst drop than holding?** 12 of 12. On QQQ the worst drop was -20% vs -35% for holding. PASS.
+- **Worst drop shallower than -40%?** Only 5 of 12. The bar is 8. On Bitcoin it still fell -51% at its worst. FAIL.
+- **No single trade lost more than 25%?** 11 of 12. The bar is 10. PASS.
 
-**Verdict: PASS.**
+**Verdict: SEATBELT.** (Updated Dec 20: we tightened the 3 tests, so this verdict changed from the emailed version.)
 
-Be clear on why. It did NOT make the most money. Holding Bitcoin made +988% over the same period; Supertrend made +304%. It passed because it made money on every market and never fell as hard as holding did. That's a bot you can actually sit through without panic-selling at the bottom.
+Be clear on why. It made money on every market and it cut its losing trades early. But on 7 of 12 markets it still sat through drops deeper than -40%. You can run it, but only with your seatbelt on: small size, and money you can leave alone through a bad stretch.
 
 Hypothetical backtest. Past results don't promise future ones. Not financial advice.
 
