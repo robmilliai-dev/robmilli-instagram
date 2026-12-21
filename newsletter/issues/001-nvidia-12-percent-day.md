@@ -30,9 +30,9 @@ The 3 tests every defendant faces:
 - **Worst drop shallower than -40%?** Only 5 of 12. The bar is 8. On Bitcoin it still fell -51% at its worst. FAIL.
 - **No single trade lost more than 25%?** 11 of 12. The bar is 10. PASS.
 
-**Verdict: SEATBELT.** (Updated Dec 20: we tightened the 3 tests, so this verdict changed from the emailed version.)
+**Verdict: YELLOW CARD.** (Updated Dec 20: we tightened the 3 tests, so this verdict changed from the emailed version.)
 
-Be clear on why. It made money on every market and it cut its losing trades early. But on 7 of 12 markets it still sat through drops deeper than -40%. You can run it, but only with your seatbelt on: small size, and money you can leave alone through a bad stretch.
+Be clear on why. It made money on every market and it cut its losing trades early. But on 7 of 12 markets it still sat through drops deeper than -40%. You can run it, but only with care: small size, and money you can leave alone through a bad stretch.
 
 Hypothetical backtest. Past results don't promise future ones. Not financial advice.
 
