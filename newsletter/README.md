@@ -13,3 +13,4 @@ milli-ai.com reads `issues.json` + `issues/*.md` from this folder at runtime (ra
 - NEVER compare to holding: no "buy-and-hold", "beat holding", "than holding", "vs holding" or hold curves, anywhere in an issue.
 - Bot on Trial uses the 3 tests and verdicts in /mnt/project-files/instagram/pipeline/3d/BOT-ON-TRIAL.md (profitable 10+/12; worst drop shallower than -40% on 8+/12; no trade lost more than 25% on 10+/12). Use the verdict listed there.
 - Before committing an issue, grep it for "hold" and rewrite any comparison.
+- Verdict names (Rob 12-21): PASS / YELLOW CARD / FAIL. Never "SEATBELT" or "PROBATION".
