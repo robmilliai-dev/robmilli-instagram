@@ -1,22 +1,22 @@
 {
- "test": "Number-led (A) vs test-led (B) covers on the first Bot on Trial batch. Compare 7-day reach within the same format (carousel vs carousel, Reel vs Reel). All 22Z Reels are Trial Reels from Dec 21.",
+ "test": "Number-led (A) vs test-led (B) covers on the first Bot on Trial batch. Compare 7-day reach within the same format. All 22Z Reels are Trial Reels from Dec 21. Re-keyed Dec 21 (W keys) for the ICT tease + 18-tested scoreboard; covers unchanged.",
  "A_number": [
-  "U02-TRIAL15-STOCH",
-  "V03-TRIAL9-52WK-REEL-A",
-  "U06-TRIAL6-SUPERTREND",
-  "U07-TRIAL15-STOCH-REEL",
-  "V10-TRIAL3-MACD-A",
-  "U11-TRIAL6-SUPERTREND-REEL"
+  "W02-TRIAL15-STOCH-A",
+  "W03-TRIAL9-52WK-REEL-A",
+  "W06-TRIAL6-SUPERTREND-A",
+  "W07-TRIAL15-STOCH-REEL-A",
+  "W10-TRIAL3-MACD-A",
+  "W11-TRIAL6-SUPERTREND-REEL-A"
  ],
  "B_test": [
-  "V01-TRIAL14-KELTNER-REEL-B",
-  "V04-TRIAL14-KELTNER-B",
-  "V05-TRIAL3-MACD-REEL-B",
-  "V08-TRIAL9-52WK-B",
-  "V09-TRIAL7-TURTLE-REEL-B"
+  "W01-TRIAL14-KELTNER-REEL-B",
+  "W04-TRIAL14-KELTNER-B",
+  "W05-TRIAL3-MACD-REEL-B",
+  "W08-TRIAL9-52WK-B",
+  "W09-TRIAL7-TURTLE-REEL-B"
  ],
  "untagged": [
-  "U12-TRIAL-SCOREBOARD",
-  "U13-TRIAL-SCOREBOARD-REEL"
+  "W12-TRIAL-SCOREBOARD",
+  "W13-TRIAL-SCOREBOARD-REEL"
  ]
 }

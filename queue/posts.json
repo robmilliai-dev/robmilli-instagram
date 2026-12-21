@@ -3919,7 +3919,8 @@
       "b42-trial/ep15-6.jpg",
       "b42-trial/ep15-7.jpg"
     ],
-    "caption": "It wins 72% of its trades. Pass or fail? ⚖️\n\nBOT ON TRIAL #15: Stochastic\nStochastic 14,3. Buy when %K crosses above %D with %D under 20. Sell when %K crosses below %D with %D over 80.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 6 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: one Bitcoin trade lost 49.6% and one Solana trade lost 61.9%. A high win rate hides the big losers.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#stochastic #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "It wins 72% of its trades. Pass or fail? ⚖️\n\nBOT ON TRIAL #15: Stochastic\nStochastic 14,3. Buy when %K crosses above %D with %D under 20. Sell when %K crosses below %D with %D over 80.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 6 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: one Bitcoin trade lost 49.6% and one Solana trade lost 61.9%. A high win rate hides the big losers.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#stochastic #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "U03-TRIAL9-52WK-REEL",
@@ -3974,7 +3975,8 @@
       "b42-trial/ep6-6.jpg",
       "b42-trial/ep6-7.jpg"
     ],
-    "caption": "2 numbers. 1 line. 12 markets. ⚖️\n\nBOT ON TRIAL #6: Supertrend\nSupertrend (10, 3). Buy when price closes above the line. Sell when it closes below.\n\n✅ Profitable on 12 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 5 of 12 (need 8)\n✅ No single trade lost 25%+ on 11 of 12 (need 10)\nVerdict: SEATBELT\n\nThe catch: drops hit -51% on Bitcoin and -72% on Solana. It failed the drop test on 7 of 12.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#supertrend #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "2 numbers. 1 line. 12 markets. ⚖️\n\nBOT ON TRIAL #6: Supertrend\nSupertrend (10, 3). Buy when price closes above the line. Sell when it closes below.\n\n✅ Profitable on 12 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 5 of 12 (need 8)\n✅ No single trade lost 25%+ on 11 of 12 (need 10)\nVerdict: SEATBELT\n\nThe catch: drops hit -51% on Bitcoin and -72% on Solana. It failed the drop test on 7 of 12.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#supertrend #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "U07-TRIAL15-STOCH-REEL",
@@ -3984,7 +3986,8 @@
     "media": [
       "reels/r14-ep15.mp4"
     ],
-    "caption": "It wins 72% of its trades. Pass or fail? ⚖️\n\nBOT ON TRIAL #15: Stochastic\nStochastic 14,3. Buy when %K crosses above %D with %D under 20. Sell when %K crosses below %D with %D over 80.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 6 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: one Bitcoin trade lost 49.6% and one Solana trade lost 61.9%. A high win rate hides the big losers.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#stochastic #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "It wins 72% of its trades. Pass or fail? ⚖️\n\nBOT ON TRIAL #15: Stochastic\nStochastic 14,3. Buy when %K crosses above %D with %D under 20. Sell when %K crosses below %D with %D over 80.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 6 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: one Bitcoin trade lost 49.6% and one Solana trade lost 61.9%. A high win rate hides the big losers.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#stochastic #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "U08-TRIAL9-52WK",
@@ -4039,7 +4042,8 @@
     "media": [
       "reels/r14-ep6.mp4"
     ],
-    "caption": "2 numbers. 1 line. 12 markets. ⚖️\n\nBOT ON TRIAL #6: Supertrend\nSupertrend (10, 3). Buy when price closes above the line. Sell when it closes below.\n\n✅ Profitable on 12 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 5 of 12 (need 8)\n✅ No single trade lost 25%+ on 11 of 12 (need 10)\nVerdict: SEATBELT\n\nThe catch: drops hit -51% on Bitcoin and -72% on Solana. It failed the drop test on 7 of 12.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#supertrend #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "2 numbers. 1 line. 12 markets. ⚖️\n\nBOT ON TRIAL #6: Supertrend\nSupertrend (10, 3). Buy when price closes above the line. Sell when it closes below.\n\n✅ Profitable on 12 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 5 of 12 (need 8)\n✅ No single trade lost 25%+ on 11 of 12 (need 10)\nVerdict: SEATBELT\n\nThe catch: drops hit -51% on Bitcoin and -72% on Solana. It failed the drop test on 7 of 12.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#supertrend #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "U12-TRIAL-SCOREBOARD",
@@ -4054,7 +4058,8 @@
       "b42-trial/board-5.jpg",
       "b42-trial/board-6.jpg"
     ],
-    "caption": "16 viral trading bots. How many passed? ⚖️\n\nBOT ON TRIAL, season 1 scoreboard. Same 3 tests for every bot, 12 markets, Jan 2020 to Nov 2026, fees in:\n1. Profitable on 10+ of 12\n2. Worst drop shallower than -40% on 8+ of 12\n3. No single trade lost 25%+ on 10+ of 12\n\n✅ PASS (2): 52-week high, Keltner breakout\n⚠️ SEATBELT (8): 200-day line, Supertrend, Turtle, EMA 9/21, RSI(2), Donchian 55, EMA ribbon, Ichimoku\n❌ FAIL (6): RSI 30/70, MACD, golden cross, Bollinger, Parabolic SAR, Stochastic\n\nThe catch: even the 2 that passed lost plenty of trades. Passing means the losses stayed small, not that it never loses.\n\nWhich one should I put on trial next? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nOur own hypothetical backtests, $10,000 per market, fees included. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #trading"
+    "caption": "16 viral trading bots. How many passed? ⚖️\n\nBOT ON TRIAL, season 1 scoreboard. Same 3 tests for every bot, 12 markets, Jan 2020 to Nov 2026, fees in:\n1. Profitable on 10+ of 12\n2. Worst drop shallower than -40% on 8+ of 12\n3. No single trade lost 25%+ on 10+ of 12\n\n✅ PASS (2): 52-week high, Keltner breakout\n⚠️ SEATBELT (8): 200-day line, Supertrend, Turtle, EMA 9/21, RSI(2), Donchian 55, EMA ribbon, Ichimoku\n❌ FAIL (6): RSI 30/70, MACD, golden cross, Bollinger, Parabolic SAR, Stochastic\n\nThe catch: even the 2 that passed lost plenty of trades. Passing means the losses stayed small, not that it never loses.\n\nWhich one should I put on trial next? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nOur own hypothetical backtests, $10,000 per market, fees included. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #trading",
+    "cancelled": true
   },
   {
     "key": "U13-TRIAL-SCOREBOARD-REEL",
@@ -4064,7 +4069,8 @@
     "media": [
       "reels/r14-board.mp4"
     ],
-    "caption": "16 viral trading bots. How many passed? ⚖️\n\nBOT ON TRIAL, season 1 scoreboard. Same 3 tests for every bot, 12 markets, Jan 2020 to Nov 2026, fees in:\n1. Profitable on 10+ of 12\n2. Worst drop shallower than -40% on 8+ of 12\n3. No single trade lost 25%+ on 10+ of 12\n\n✅ PASS (2): 52-week high, Keltner breakout\n⚠️ SEATBELT (8): 200-day line, Supertrend, Turtle, EMA 9/21, RSI(2), Donchian 55, EMA ribbon, Ichimoku\n❌ FAIL (6): RSI 30/70, MACD, golden cross, Bollinger, Parabolic SAR, Stochastic\n\nThe catch: even the 2 that passed lost plenty of trades. Passing means the losses stayed small, not that it never loses.\n\nWhich one should I put on trial next? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nOur own hypothetical backtests, $10,000 per market, fees included. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #trading"
+    "caption": "16 viral trading bots. How many passed? ⚖️\n\nBOT ON TRIAL, season 1 scoreboard. Same 3 tests for every bot, 12 markets, Jan 2020 to Nov 2026, fees in:\n1. Profitable on 10+ of 12\n2. Worst drop shallower than -40% on 8+ of 12\n3. No single trade lost 25%+ on 10+ of 12\n\n✅ PASS (2): 52-week high, Keltner breakout\n⚠️ SEATBELT (8): 200-day line, Supertrend, Turtle, EMA 9/21, RSI(2), Donchian 55, EMA ribbon, Ichimoku\n❌ FAIL (6): RSI 30/70, MACD, golden cross, Bollinger, Parabolic SAR, Stochastic\n\nThe catch: even the 2 that passed lost plenty of trades. Passing means the losses stayed small, not that it never loses.\n\nWhich one should I put on trial next? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nOur own hypothetical backtests, $10,000 per market, fees included. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #trading",
+    "cancelled": true
   },
   {
     "key": "V01-TRIAL14-KELTNER-REEL-B",
@@ -4074,7 +4080,8 @@
     "media": [
       "reels/r15-ep14B.mp4"
     ],
-    "caption": "1 channel. 12 markets. 6 years. ⚖️\n\nBOT ON TRIAL #14: Keltner breakout\nBuy when price closes above the 20-day average + 2x ATR(20). Sell when it closes back below the 20-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 9 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: it won only 44% to 63% of its trades. It passes by cutting losers fast, not by being right.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#keltner #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "1 channel. 12 markets. 6 years. ⚖️\n\nBOT ON TRIAL #14: Keltner breakout\nBuy when price closes above the 20-day average + 2x ATR(20). Sell when it closes back below the 20-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 9 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: it won only 44% to 63% of its trades. It passes by cutting losers fast, not by being right.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#keltner #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "V03-TRIAL9-52WK-REEL-A",
@@ -4084,7 +4091,8 @@
     "media": [
       "reels/r15-ep9A.mp4"
     ],
-    "caption": "Buy only at a 52-week high? I put it on trial. ⚖️\n\nBOT ON TRIAL #9: 52-week high\nBuy when price closes above its highest close of the past year. Sell when it closes below the 50-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 11 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: only 5 to 18 trades per market in almost 7 years. Apple made +1.6%, Meta +5%. Long, boring stretches.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#momentum #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "Buy only at a 52-week high? I put it on trial. ⚖️\n\nBOT ON TRIAL #9: 52-week high\nBuy when price closes above its highest close of the past year. Sell when it closes below the 50-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 11 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: only 5 to 18 trades per market in almost 7 years. Apple made +1.6%, Meta +5%. Long, boring stretches.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#momentum #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "V04-TRIAL14-KELTNER-B",
@@ -4100,7 +4108,8 @@
       "b42-trial/ep14-6.jpg",
       "b42-trial/ep14-7.jpg"
     ],
-    "caption": "1 channel. 12 markets. 6 years. ⚖️\n\nBOT ON TRIAL #14: Keltner breakout\nBuy when price closes above the 20-day average + 2x ATR(20). Sell when it closes back below the 20-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 9 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: it won only 44% to 63% of its trades. It passes by cutting losers fast, not by being right.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#keltner #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "1 channel. 12 markets. 6 years. ⚖️\n\nBOT ON TRIAL #14: Keltner breakout\nBuy when price closes above the 20-day average + 2x ATR(20). Sell when it closes back below the 20-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 9 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: it won only 44% to 63% of its trades. It passes by cutting losers fast, not by being right.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#keltner #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "V05-TRIAL3-MACD-REEL-B",
@@ -4110,7 +4119,8 @@
     "media": [
       "reels/r15-ep3B.mp4"
     ],
-    "caption": "Trading's most famous 2 lines, on trial. ⚖️\n\nBOT ON TRIAL #3: MACD cross\nBuy when the MACD line (12, 26) crosses above its 9-day signal. Sell when it crosses below.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 9 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: it won only 36% to 49% of its trades, and drops hit -85% on Solana and -70% on Meta.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#macd #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "Trading's most famous 2 lines, on trial. ⚖️\n\nBOT ON TRIAL #3: MACD cross\nBuy when the MACD line (12, 26) crosses above its 9-day signal. Sell when it crosses below.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 9 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: it won only 36% to 49% of its trades, and drops hit -85% on Solana and -70% on Meta.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#macd #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "V08-TRIAL9-52WK-B",
@@ -4126,7 +4136,8 @@
       "b42-trial/ep9-6.jpg",
       "b42-trial/ep9-7.jpg"
     ],
-    "caption": "Buy only at a 52-week high? I put it on trial. ⚖️\n\nBOT ON TRIAL #9: 52-week high\nBuy when price closes above its highest close of the past year. Sell when it closes below the 50-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 11 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: only 5 to 18 trades per market in almost 7 years. Apple made +1.6%, Meta +5%. Long, boring stretches.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#momentum #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "Buy only at a 52-week high? I put it on trial. ⚖️\n\nBOT ON TRIAL #9: 52-week high\nBuy when price closes above its highest close of the past year. Sell when it closes below the 50-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 11 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: only 5 to 18 trades per market in almost 7 years. Apple made +1.6%, Meta +5%. Long, boring stretches.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#momentum #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "V09-TRIAL7-TURTLE-REEL-B",
@@ -4136,7 +4147,8 @@
     "media": [
       "reels/r15-ep7B.mp4"
     ],
-    "caption": "The famous Turtle rules. 12 markets. 6 years. ⚖️\n\nBOT ON TRIAL #7: Turtle breakout\nBuy when price closes above its 20-day high. Sell when it closes below its 10-day low.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 6 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: SEATBELT\n\nThe catch: Netflix lost 6.3%, and the drop hit -75% on Solana.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#turtletrading #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "The famous Turtle rules. 12 markets. 6 years. ⚖️\n\nBOT ON TRIAL #7: Turtle breakout\nBuy when price closes above its 20-day high. Sell when it closes below its 10-day low.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 6 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: SEATBELT\n\nThe catch: Netflix lost 6.3%, and the drop hit -75% on Solana.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#turtletrading #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
   },
   {
     "key": "V10-TRIAL3-MACD-A",
@@ -4152,6 +4164,172 @@
       "b42-trial/ep3-6.jpg",
       "b42-trial/ep3-7.jpg"
     ],
-    "caption": "Trading's most famous 2 lines, on trial. ⚖️\n\nBOT ON TRIAL #3: MACD cross\nBuy when the MACD line (12, 26) crosses above its 9-day signal. Sell when it crosses below.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 9 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: it won only 36% to 49% of its trades, and drops hit -85% on Solana and -70% on Meta.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#macd #tradingbot #backtesting #algotrading #botontrial"
+    "caption": "Trading's most famous 2 lines, on trial. ⚖️\n\nBOT ON TRIAL #3: MACD cross\nBuy when the MACD line (12, 26) crosses above its 9-day signal. Sell when it crosses below.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 9 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: it won only 36% to 49% of its trades, and drops hit -85% on Solana and -70% on Meta.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 16 tested, 2 PASS, 8 SEATBELT, 6 FAIL. Follow so you see who's next.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#macd #tradingbot #backtesting #algotrading #botontrial",
+    "cancelled": true
+  },
+  {
+    "key": "W01-TRIAL14-KELTNER-REEL-B",
+    "kind": "reel",
+    "scheduledAt": "2026-12-21T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r16-ep14B.mp4"
+    ],
+    "caption": "1 channel. 12 markets. 6 years. ⚖️\n\nBOT ON TRIAL #14: Keltner breakout\nBuy when price closes above the 20-day average + 2x ATR(20). Sell when it closes back below the 20-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 9 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: it won only 44% to 63% of its trades. It passes by cutting losers fast, not by being right.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#keltner #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W02-TRIAL15-STOCH-A",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-22T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b42-trial/ep15-1.jpg",
+      "b42-trial/ep15-2.jpg",
+      "b42-trial/ep15-3.jpg",
+      "b42-trial/ep15-4.jpg",
+      "b42-trial/ep15-5.jpg",
+      "b42-trial/ep15-6w.jpg",
+      "b42-trial/ep15-7w.jpg"
+    ],
+    "caption": "It wins 72% of its trades. Pass or fail? ⚖️\n\nBOT ON TRIAL #15: Stochastic\nStochastic 14,3. Buy when %K crosses above %D with %D under 20. Sell when %K crosses below %D with %D over 80.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 6 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: one Bitcoin trade lost 49.6% and one Solana trade lost 61.9%. A high win rate hides the big losers.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#stochastic #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W03-TRIAL9-52WK-REEL-A",
+    "kind": "reel",
+    "scheduledAt": "2026-12-22T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r16-ep9A.mp4"
+    ],
+    "caption": "Buy only at a 52-week high? I put it on trial. ⚖️\n\nBOT ON TRIAL #9: 52-week high\nBuy when price closes above its highest close of the past year. Sell when it closes below the 50-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 11 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: only 5 to 18 trades per market in almost 7 years. Apple made +1.6%, Meta +5%. Long, boring stretches.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#momentum #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W04-TRIAL14-KELTNER-B",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-23T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b42-trial/ep14-1B.jpg",
+      "b42-trial/ep14-2.jpg",
+      "b42-trial/ep14-3.jpg",
+      "b42-trial/ep14-4.jpg",
+      "b42-trial/ep14-5.jpg",
+      "b42-trial/ep14-6w.jpg",
+      "b42-trial/ep14-7w.jpg"
+    ],
+    "caption": "1 channel. 12 markets. 6 years. ⚖️\n\nBOT ON TRIAL #14: Keltner breakout\nBuy when price closes above the 20-day average + 2x ATR(20). Sell when it closes back below the 20-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 9 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: it won only 44% to 63% of its trades. It passes by cutting losers fast, not by being right.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#keltner #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W05-TRIAL3-MACD-REEL-B",
+    "kind": "reel",
+    "scheduledAt": "2026-12-23T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r16-ep3B.mp4"
+    ],
+    "caption": "Trading's most famous 2 lines, on trial. ⚖️\n\nBOT ON TRIAL #3: MACD cross\nBuy when the MACD line (12, 26) crosses above its 9-day signal. Sell when it crosses below.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 9 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: it won only 36% to 49% of its trades, and drops hit -85% on Solana and -70% on Meta.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#macd #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W06-TRIAL6-SUPERTREND-A",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-24T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b42-trial/ep6-1.jpg",
+      "b42-trial/ep6-2.jpg",
+      "b42-trial/ep6-3.jpg",
+      "b42-trial/ep6-4.jpg",
+      "b42-trial/ep6-5.jpg",
+      "b42-trial/ep6-6w.jpg",
+      "b42-trial/ep6-7w.jpg"
+    ],
+    "caption": "2 numbers. 1 line. 12 markets. ⚖️\n\nBOT ON TRIAL #6: Supertrend\nSupertrend (10, 3). Buy when price closes above the line. Sell when it closes below.\n\n✅ Profitable on 12 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 5 of 12 (need 8)\n✅ No single trade lost 25%+ on 11 of 12 (need 10)\nVerdict: YELLOW CARD: one more foul and it's out.\n\nThe catch: drops hit -51% on Bitcoin and -72% on Solana. It failed the drop test on 7 of 12.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#supertrend #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W07-TRIAL15-STOCH-REEL-A",
+    "kind": "reel",
+    "scheduledAt": "2026-12-24T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r16-ep15.mp4"
+    ],
+    "caption": "It wins 72% of its trades. Pass or fail? ⚖️\n\nBOT ON TRIAL #15: Stochastic\nStochastic 14,3. Buy when %K crosses above %D with %D under 20. Sell when %K crosses below %D with %D over 80.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 6 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: one Bitcoin trade lost 49.6% and one Solana trade lost 61.9%. A high win rate hides the big losers.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#stochastic #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W08-TRIAL9-52WK-B",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-25T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b42-trial/ep9-1B.jpg",
+      "b42-trial/ep9-2.jpg",
+      "b42-trial/ep9-3.jpg",
+      "b42-trial/ep9-4.jpg",
+      "b42-trial/ep9-5.jpg",
+      "b42-trial/ep9-6w.jpg",
+      "b42-trial/ep9-7w.jpg"
+    ],
+    "caption": "Buy only at a 52-week high? I put it on trial. ⚖️\n\nBOT ON TRIAL #9: 52-week high\nBuy when price closes above its highest close of the past year. Sell when it closes below the 50-day average.\n\n✅ Profitable on 12 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 11 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: PASS\n\nThe catch: only 5 to 18 trades per market in almost 7 years. Apple made +1.6%, Meta +5%. Long, boring stretches.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#momentum #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W09-TRIAL7-TURTLE-REEL-B",
+    "kind": "reel",
+    "scheduledAt": "2026-12-25T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r16-ep7B.mp4"
+    ],
+    "caption": "The famous Turtle rules. 12 markets. 6 years. ⚖️\n\nBOT ON TRIAL #7: Turtle breakout\nBuy when price closes above its 20-day high. Sell when it closes below its 10-day low.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 6 of 12 (need 8)\n✅ No single trade lost 25%+ on 12 of 12 (need 10)\nVerdict: YELLOW CARD: one more foul and it's out.\n\nThe catch: Netflix lost 6.3%, and the drop hit -75% on Solana.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#turtletrading #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W10-TRIAL3-MACD-A",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-26T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b42-trial/ep3-1A.jpg",
+      "b42-trial/ep3-2.jpg",
+      "b42-trial/ep3-3.jpg",
+      "b42-trial/ep3-4.jpg",
+      "b42-trial/ep3-5.jpg",
+      "b42-trial/ep3-6w.jpg",
+      "b42-trial/ep3-7w.jpg"
+    ],
+    "caption": "Trading's most famous 2 lines, on trial. ⚖️\n\nBOT ON TRIAL #3: MACD cross\nBuy when the MACD line (12, 26) crosses above its 9-day signal. Sell when it crosses below.\n\n✅ Profitable on 11 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 9 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: it won only 36% to 49% of its trades, and drops hit -85% on Solana and -70% on Meta.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#macd #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W11-TRIAL6-SUPERTREND-REEL-A",
+    "kind": "reel",
+    "scheduledAt": "2026-12-26T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r16-ep6.mp4"
+    ],
+    "caption": "2 numbers. 1 line. 12 markets. ⚖️\n\nBOT ON TRIAL #6: Supertrend\nSupertrend (10, 3). Buy when price closes above the line. Sell when it closes below.\n\n✅ Profitable on 12 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 5 of 12 (need 8)\n✅ No single trade lost 25%+ on 11 of 12 (need 10)\nVerdict: YELLOW CARD: one more foul and it's out.\n\nThe catch: drops hit -51% on Bitcoin and -72% on Solana. It failed the drop test on 7 of 12.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT. Follow so you see it.\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#supertrend #tradingbot #backtesting #algotrading #botontrial"
+  },
+  {
+    "key": "W12-TRIAL-SCOREBOARD",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-27T19:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "b42-trial/board-1w.jpg",
+      "b42-trial/board-2w.jpg",
+      "b42-trial/board-3w.jpg",
+      "b42-trial/board-4w.jpg",
+      "b42-trial/board-5w.jpg",
+      "b42-trial/board-6w.jpg"
+    ],
+    "caption": "18 viral trading bots. How many passed? ⚖️\n\nBOT ON TRIAL, season 1 scoreboard. Same 3 tests for every bot, 12 markets, Jan 2020 to Nov 2026, fees in:\n1. Profitable on 10+ of 12\n2. Worst drop shallower than -40% on 8+ of 12\n3. No single trade lost 25%+ on 10+ of 12\n\n✅ PASS (3): 52-week high, Keltner breakout, ICT fair value gap (daily, our rule version)\n🟨 YELLOW CARD (8): 200-day line, Supertrend, Turtle, EMA 9/21, RSI(2), Donchian 55, EMA ribbon, Ichimoku\n❌ FAIL (7): RSI 30/70, MACD, golden cross, Bollinger, Parabolic SAR, Stochastic, ICT liquidity sweep (our rule version)\n\nThe catch: even the 3 that passed lost plenty of trades. Passing means the losses stayed small, not that it never loses.\n\nNext up: the full ICT episode. Which one should I put on trial after that? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nOur own hypothetical backtests, $10,000 per market, fees included. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #trading"
+  },
+  {
+    "key": "W13-TRIAL-SCOREBOARD-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-27T22:00:00Z",
+    "keyword": "BACKTEST",
+    "media": [
+      "reels/r16-board.mp4"
+    ],
+    "caption": "18 viral trading bots. How many passed? ⚖️\n\nBOT ON TRIAL, season 1 scoreboard. Same 3 tests for every bot, 12 markets, Jan 2020 to Nov 2026, fees in:\n1. Profitable on 10+ of 12\n2. Worst drop shallower than -40% on 8+ of 12\n3. No single trade lost 25%+ on 10+ of 12\n\n✅ PASS (3): 52-week high, Keltner breakout, ICT fair value gap (daily, our rule version)\n🟨 YELLOW CARD (8): 200-day line, Supertrend, Turtle, EMA 9/21, RSI(2), Donchian 55, EMA ribbon, Ichimoku\n❌ FAIL (7): RSI 30/70, MACD, golden cross, Bollinger, Parabolic SAR, Stochastic, ICT liquidity sweep (our rule version)\n\nThe catch: even the 3 that passed lost plenty of trades. Passing means the losses stayed small, not that it never loses.\n\nNext up: the full ICT episode. Which one should I put on trial after that? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nOur own hypothetical backtests, $10,000 per market, fees included. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #trading"
   }
 ]
