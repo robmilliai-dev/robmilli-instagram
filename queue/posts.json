@@ -4331,5 +4331,81 @@
       "reels/r16-board.mp4"
     ],
     "caption": "18 viral trading bots. How many passed? ⚖️\n\nBOT ON TRIAL, season 1 scoreboard. Same 3 tests for every bot, 12 markets, Jan 2020 to Nov 2026, fees in:\n1. Profitable on 10+ of 12\n2. Worst drop shallower than -40% on 8+ of 12\n3. No single trade lost 25%+ on 10+ of 12\n\n✅ PASS (3): 52-week high, Keltner breakout, ICT fair value gap (daily, our rule version)\n🟨 YELLOW CARD (8): 200-day line, Supertrend, Turtle, EMA 9/21, RSI(2), Donchian 55, EMA ribbon, Ichimoku\n❌ FAIL (7): RSI 30/70, MACD, golden cross, Bollinger, Parabolic SAR, Stochastic, ICT liquidity sweep (our rule version)\n\nThe catch: even the 3 that passed lost plenty of trades. Passing means the losses stayed small, not that it never loses.\n\nNext up: the full ICT episode. Which one should I put on trial after that? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nOur own hypothetical backtests, $10,000 per market, fees included. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #trading"
+  },
+  {
+    "key": "X01-TRIAL17-ICT-FVG-FACE",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-28T19:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "I put ICT on trial. Guess the verdict before the last slide. ⚖️\n\nBOT ON TRIAL #17: ICT fair value gap\nOur rule version of a daily fair value gap: buy the retrace to the top of a bullish gap within 10 days, price above the 50 EMA. Stop under the middle candle, target 2x the risk.\n\n✅ Profitable on 10 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 9 of 12 (need 8)\n✅ No single trade lost 25%+ on 11 of 12 (need 10)\nVerdict: PASS\n\nThe catch: that PASS is the daily chart only. The same idea on the 1-hour chart was profitable on just 2 of 11 markets. And only 33% to 43% of trades won.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT liquidity sweep. Follow so you see it.\n\nICT ideas in our own rule version. Not affiliated with or endorsed by ICT (Michael Huddleston).\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#ict #fairvaluegap #tradingbot #backtesting #algotrading #botontrial",
+    "media": [
+      "b44-ict/ep17-1.jpg",
+      "b44-ict/ep17-2.jpg",
+      "b44-ict/ep17-3.jpg",
+      "b44-ict/ep17-4.jpg",
+      "b44-ict/ep17-5.jpg",
+      "b44-ict/ep17-6.jpg",
+      "b44-ict/ep17-7.jpg"
+    ]
+  },
+  {
+    "key": "X02-TRIAL17-ICT-FVG-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-28T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "I put ICT on trial. Guess the verdict before the last slide. ⚖️\n\nBOT ON TRIAL #17: ICT fair value gap\nOur rule version of a daily fair value gap: buy the retrace to the top of a bullish gap within 10 days, price above the 50 EMA. Stop under the middle candle, target 2x the risk.\n\n✅ Profitable on 10 of 12 markets (need 10)\n✅ Worst drop shallower than -40% on 9 of 12 (need 8)\n✅ No single trade lost 25%+ on 11 of 12 (need 10)\nVerdict: PASS\n\nThe catch: that PASS is the daily chart only. The same idea on the 1-hour chart was profitable on just 2 of 11 markets. And only 33% to 43% of trades won.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: ICT liquidity sweep. Follow so you see it.\n\nICT ideas in our own rule version. Not affiliated with or endorsed by ICT (Michael Huddleston).\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#ict #fairvaluegap #tradingbot #backtesting #algotrading #botontrial",
+    "media": [
+      "reels/r18-ep17.mp4"
+    ]
+  },
+  {
+    "key": "X03-TRIAL18-ICT-SWEEP-FACE",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-29T19:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "The ICT liquidity sweep, on trial. PASS or FAIL? Guess first. ⚖️\n\nBOT ON TRIAL #18: ICT liquidity sweep\nOur rule version of a liquidity sweep + market structure shift: price takes out the 20-day low, then closes above the sweep candle's high within 5 days. Stop at the sweep low, target 2x the risk.\n\n❌ Profitable on 6 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 9 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: Netflix made +247%, but Meta lost 56% and Solana lost 53%. On the 1-hour chart it was profitable on just 4 of 11.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: you pick. Comment the bot you want tested. Follow so you see it.\n\nICT ideas in our own rule version. Not affiliated with or endorsed by ICT (Michael Huddleston).\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#ict #liquiditysweep #tradingbot #backtesting #algotrading #botontrial",
+    "media": [
+      "b44-ict/ep18-1.jpg",
+      "b44-ict/ep18-2.jpg",
+      "b44-ict/ep18-3.jpg",
+      "b44-ict/ep18-4.jpg",
+      "b44-ict/ep18-5.jpg",
+      "b44-ict/ep18-6.jpg",
+      "b44-ict/ep18-7.jpg"
+    ]
+  },
+  {
+    "key": "X04-TRIAL18-ICT-SWEEP-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-29T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "The ICT liquidity sweep, on trial. PASS or FAIL? Guess first. ⚖️\n\nBOT ON TRIAL #18: ICT liquidity sweep\nOur rule version of a liquidity sweep + market structure shift: price takes out the 20-day low, then closes above the sweep candle's high within 5 days. Stop at the sweep low, target 2x the risk.\n\n❌ Profitable on 6 of 12 markets (need 10)\n❌ Worst drop shallower than -40% on 4 of 12 (need 8)\n❌ No single trade lost 25%+ on 9 of 12 (need 10)\nVerdict: FAIL\n\nThe catch: Netflix made +247%, but Meta lost 56% and Solana lost 53%. On the 1-hour chart it was profitable on just 4 of 11.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Send this to the friend who keeps buying bots.\n\nScoreboard so far: 18 tested, 3 PASS, 8 YELLOW CARD, 7 FAIL. Next on trial: you pick. Comment the bot you want tested. Follow so you see it.\n\nICT ideas in our own rule version. Not affiliated with or endorsed by ICT (Michael Huddleston).\n\nOur own hypothetical backtest: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. Past results do not predict future results. Not financial advice.\n#ict #liquiditysweep #tradingbot #backtesting #algotrading #botontrial",
+    "media": [
+      "reels/r18-ep18.mp4"
+    ]
+  },
+  {
+    "key": "X05-EARLY-USERS",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-30T19:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "What early users said about Milli.ai. Word for word, no edits. 👀\n\nJames R., Daniel P. and Brandon F. got a free look at the product and told us what they think, including the parts we don't love.\n\nEarly users. Shared after a free look at the product from Rob. Not paying customers. No star ratings were given.\n\nWant to judge it yourself? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Then tell me what you think.\n#tradingbot #aitrading #algotrading #botontrial",
+    "media": [
+      "b44-ict/rev-1.jpg",
+      "b44-ict/rev-2.jpg",
+      "b44-ict/rev-3.jpg",
+      "b44-ict/rev-4.jpg",
+      "b44-ict/rev-5.jpg"
+    ]
+  },
+  {
+    "key": "X06-EARLY-USERS-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-30T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "What early users said about Milli.ai. Word for word, no edits. 👀\n\nJames R. and Brandon F. got a free look at the product and told us what they think, including the parts we don't love.\n\nEarly users. Shared after a free look at the product from Rob. Not paying customers. No star ratings were given.\n\nWant to judge it yourself? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial. Then tell me what you think.\n#tradingbot #aitrading #algotrading #botontrial",
+    "media": [
+      "reels/r17-reviews-short.mp4"
+    ]
   }
 ]
