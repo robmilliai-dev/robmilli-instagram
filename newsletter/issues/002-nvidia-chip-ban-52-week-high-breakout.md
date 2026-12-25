@@ -34,7 +34,9 @@ The 3 tests every defendant faces:
 - **Worst drop shallower than -40%?** 11 of 12. The bar is 8. PASS.
 - **No single trade lost more than 25%?** 12 of 12. The bar is 10. PASS.
 
-**Verdict: PASS.** 3 for 3. Last week's Supertrend got a yellow card. This one walked out clean.
+**Verdict: PASS.** 3 for 3. This one walked out clean.
+
+**A correction I owe you.** Last week's email called Supertrend a PASS. Since then I made my tests tougher and simpler: does it make money, does it survive the drops, does it avoid the blowup trade. Under those rules Supertrend scored 2 of 3. That's a yellow card, and the web version of issue #1 now says so. I'd rather tell you I moved the bar than pretend I didn't.
 
 **Why it passed:** it waits. It trades rarely, just 5 to 18 trades per market in almost 7 years, and only when price has already broken out to a new high. On Bitcoin it made +503% over 10 trades, and its worst drop along the way was -28%. On Solana it made +6,651% on just 5 trades, and all 5 won.
 
@@ -54,10 +56,24 @@ Run it on your watchlist Sunday night. It swaps "I have a feeling" for actual nu
 
 ## Want it done for you?
 
-Don't want to paste prices into a chatbot every week? The AI Desk does the watching for you: finished, tested bots, and a Risk Manager that can veto any trade. And there's a real deadline on this one. Buy the Desk outright by December 31 and the Crash Shield Bot is yours to keep. On January 1 it goes back to Desk Live members only. Look inside: {{offerUrl}}
+That prompt works. But be honest with yourself: are you really going to export a year of prices and paste them into a chatbot every Sunday night, for every stock on your watchlist? Most people do it twice. Then life happens.
+
+That's the job the AI Desk does. 11 finished AI trading bots that do the watching for you. One scans your markets and pings your phone when a rule fires. One reads any chart you send it. Six AI analysts argue about your trade, and a Risk Manager can veto it. None of them ever touch your money. You make every call.
+
+At my own site's prices, everything in the Desk adds up to $2,175. You pay $349, once. Or 3 payments of $129. If it isn't running in 7 days, I'll set it up with you myself. Still not running? Every dollar back, and you keep the files.
+
+It's not for you if you want a bot to trade while you sleep. Nothing here places a trade.
+
+Now the deadline, and the reason for it. Every month I add one new bot to Desk Live, my $29-a-month members' feed. December's is the Crash Shield, which steps your bots aside when a market breaks below its long-term trend. Buy the AI Desk outright for $349 by midnight December 31 and the Crash Shield stays on your desk for good. On January 1 it belongs to Desk Live members only, because that's what they pay for. (The trial and the payment plan don't include it.)
+
+Get the AI Desk: {{offerUrl}}
 
 Rather start free? The step-by-step guides are here: {{siteUrl}}/free
 
 Hit reply and tell me: which viral bot should go on trial next?
 
-P.S. The Crash Shield Bot is this month's bonus. Buy the AI Desk outright by December 31 and you keep it for good. After that, it's members only: {{offerUrl}}
+Rob
+
+P.S. Four days left. Buy the AI Desk outright for $349 by December 31 and the Crash Shield is yours for good. After that, it's members only: {{offerUrl}}
+
+P.P.S. Want to kick the tires first? The whole Desk for 14 days is $49. You'll find it on the same page: {{offerUrl}}
