@@ -74,6 +74,6 @@ Hit reply and tell me: which viral bot should go on trial next?
 
 Rob
 
-P.S. Four days left. Buy the AI Desk outright for $349 by December 31 and the Crash Shield is yours for good. After that, it's members only: {{offerUrl}}
+P.S. You have until midnight December 31. Buy the AI Desk outright for $349 by December 31 and the Crash Shield is yours for good. After that, it's members only: {{offerUrl}}
 
 P.P.S. Want to kick the tires first? The whole Desk for 14 days is $49. You'll find it on the same page: {{offerUrl}}
