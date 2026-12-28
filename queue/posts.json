@@ -4407,5 +4407,81 @@
     "media": [
       "reels/r17-reviews-short.mp4"
     ]
+  },
+  {
+    "key": "Y01-PASSED3-FACE",
+    "kind": "carousel",
+    "scheduledAt": "2026-12-31T19:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "18 trading bots on trial. Only 3 passed. Guess which 3 before you swipe. ⚖️\n\nSame 3 tests for every bot, 12 markets:\n1. Profitable on 10+ of 12\n2. Worst drop shallower than -40% on 8+ of 12\n3. No single trade lost 25%+ on 10+ of 12\n\n✅ #9 52-week high: 12/12 profitable, 11/12 drops OK, 12/12 no big loser\n✅ #14 Keltner breakout: 12/12, 9/12, 12/12\n✅ #17 ICT fair value gap (daily, our rule version): 10/12, 9/12, 11/12\n\nThe catch: 17 of 18 bots made money. The drop test is what sank the other 15.\n\nWhich bot should go on trial next? Comment its name. The most-asked one is #19.\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nOur own hypothetical backtests: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. ICT = our own rule version of ICT ideas, not affiliated with or endorsed by ICT. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #trading",
+    "media": [
+      "b45-y/pass3-1.jpg",
+      "b45-y/pass3-2.jpg",
+      "b45-y/pass3-3.jpg",
+      "b45-y/pass3-4.jpg",
+      "b45-y/pass3-5.jpg",
+      "b45-y/pass3-6.jpg",
+      "b45-y/pass3-7.jpg"
+    ]
+  },
+  {
+    "key": "Y02-PASSED3-REEL",
+    "kind": "reel",
+    "scheduledAt": "2026-12-31T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "18 trading bots on trial. Only 3 passed. Guess which 3 before the reveal. ⚖️\n\nSame 3 tests for every bot, 12 markets:\n1. Profitable on 10+ of 12\n2. Worst drop shallower than -40% on 8+ of 12\n3. No single trade lost 25%+ on 10+ of 12\n\n✅ #9 52-week high: 12/12 profitable, 11/12 drops OK, 12/12 no big loser\n✅ #14 Keltner breakout: 12/12, 9/12, 12/12\n✅ #17 ICT fair value gap (daily, our rule version): 10/12, 9/12, 11/12\n\nThe catch: 17 of 18 bots made money. The drop test is what sank the other 15.\n\nWhich bot should go on trial next? Comment its name. The most-asked one is #19.\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nOur own hypothetical backtests: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. ICT = our own rule version of ICT ideas, not affiliated with or endorsed by ICT. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #trading\n\nThe early-user quote in this Reel is word for word. Early user. Shared after a free look at the product from Rob. Not a paying customer.",
+    "media": [
+      "reels/r19-pass3.mp4"
+    ]
+  },
+  {
+    "key": "Y03-KILLER-TEST-FACE",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-01T19:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "17 of 18 trading bots made money. 15 still failed. Which test killed them? Guess 1, 2 or 3 first. 🧠\n\n1. Make money (profitable on 10+ of 12 markets): 1 of 18 failed\n2. Survive the drops (worst drop shallower than -40% on 8+ of 12): 14 of 18 failed\n3. No disaster trade (no single trade lost 25%+ on 10+ of 12): 8 of 18 failed\n\nThe killer was the drop. Making money was the easy part. Not getting wrecked on the way there is where most bots fail.\n\nDid you guess it? Tell me below, then comment the bot you want on trial next.\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nOur own hypothetical backtests: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. ICT = our own rule version of ICT ideas, not affiliated with or endorsed by ICT. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #riskmanagement",
+    "media": [
+      "b45-y/kill-1.jpg",
+      "b45-y/kill-2.jpg",
+      "b45-y/kill-3.jpg",
+      "b45-y/kill-4.jpg",
+      "b45-y/kill-5.jpg",
+      "b45-y/kill-6.jpg"
+    ]
+  },
+  {
+    "key": "Y04-KILLER-TEST-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-01T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "17 of 18 trading bots made money. 15 still failed. Which test killed them? Guess 1, 2 or 3 first. 🧠\n\n1. Make money (profitable on 10+ of 12 markets): 1 of 18 failed\n2. Survive the drops (worst drop shallower than -40% on 8+ of 12): 14 of 18 failed\n3. No disaster trade (no single trade lost 25%+ on 10+ of 12): 8 of 18 failed\n\nThe killer was the drop. Making money was the easy part. Not getting wrecked on the way there is where most bots fail.\n\nDid you guess it? Tell me below, then comment the bot you want on trial next.\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nOur own hypothetical backtests: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. Jan 2020 to Nov 2026, $10,000 each, fees included. ICT = our own rule version of ICT ideas, not affiliated with or endorsed by ICT. Past results do not predict future results. Not financial advice.\n#tradingbot #backtesting #algotrading #botontrial #riskmanagement",
+    "media": [
+      "reels/r19-kill.mp4"
+    ]
+  },
+  {
+    "key": "Y05-ICT-TWO-CHARTS-FACE",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-02T19:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "Same ICT idea. 2 charts. 1 failed hard. Daily or 1-hour? Guess before you swipe. ⚖️\n\nOur rule version of a fair value gap: buy the retrace to the top of a bullish gap (within 10 bars, price above the 50 EMA). Stop under the middle candle, target 2x the risk.\n\n📅 Daily chart: profitable on 10 of 12 markets (Jan 2020 to Nov 2026)\n⏱️ 1-hour chart: profitable on just 2 of 11 (Dec 2023 or Nov 2024 to Nov 2026)\n\nWhy? On crypto the 1-hour version took 657 to 798 trades in 2 years. The daily took about 100 in almost 7. About 1 in 3 trades won on both charts. On the daily the winners were big enough. On the 1-hour, small losses and fees piled up faster.\n\nA rule that passes on one chart can fail on another. Test the exact version you will run.\n\nWhich chart do you trade on? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nOur own hypothetical backtest of our ICT rule version. Not affiliated with or endorsed by ICT (Michael Huddleston). Daily: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. 1-hour: Bitcoin, Ethereum, Solana, BNB, XRP, Dogecoin, S&P 500, Nasdaq, Nvidia, Tesla, Gold. Fees included. Past results do not predict future results. Not financial advice.\n#ict #fairvaluegap #tradingbot #backtesting #botontrial",
+    "media": [
+      "b45-y/two-1.jpg",
+      "b45-y/two-2.jpg",
+      "b45-y/two-3.jpg",
+      "b45-y/two-4.jpg",
+      "b45-y/two-5.jpg",
+      "b45-y/two-6.jpg"
+    ]
+  },
+  {
+    "key": "Y06-ICT-TWO-CHARTS-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-02T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "Same ICT idea. 2 charts. 1 failed hard. Daily or 1-hour? Guess before the reveal. ⚖️\n\nOur rule version of a fair value gap: buy the retrace to the top of a bullish gap (within 10 bars, price above the 50 EMA). Stop under the middle candle, target 2x the risk.\n\n📅 Daily chart: profitable on 10 of 12 markets (Jan 2020 to Nov 2026)\n⏱️ 1-hour chart: profitable on just 2 of 11 (Dec 2023 or Nov 2024 to Nov 2026)\n\nWhy? On crypto the 1-hour version took 657 to 798 trades in 2 years. The daily took about 100 in almost 7. About 1 in 3 trades won on both charts. On the daily the winners were big enough. On the 1-hour, small losses and fees piled up faster.\n\nA rule that passes on one chart can fail on another. Test the exact version you will run.\n\nWhich chart do you trade on? Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nOur own hypothetical backtest of our ICT rule version. Not affiliated with or endorsed by ICT (Michael Huddleston). Daily: Bitcoin, Ethereum, Solana, S&P 500, Nasdaq, Nvidia, Tesla, Apple, Gold, Meta, Netflix, AMD. 1-hour: Bitcoin, Ethereum, Solana, BNB, XRP, Dogecoin, S&P 500, Nasdaq, Nvidia, Tesla, Gold. Fees included. Past results do not predict future results. Not financial advice.\n#ict #fairvaluegap #tradingbot #backtesting #botontrial\n\nThe early-user quote in this Reel is word for word. Early user. Shared after a free look at the product from Rob. Not a paying customer.",
+    "media": [
+      "reels/r19-two.mp4"
+    ]
   }
 ]
