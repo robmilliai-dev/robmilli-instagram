@@ -4552,5 +4552,15 @@
     "media": [
       "reels/race-vote5.mp4"
     ]
+  },
+  {
+    "key": "Z07-2021-SIX-DIED-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-06T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "6 trading bots died in 12 weeks. Guess who lasted longest. ⏳\n\nComment your guess before the end.\n\nSame race: 18 bots, $10,000 each, on Bitcoin since Jan 2020. One rule: fall 40% from your own peak and you're out.\nSupertrend: out May 12, 2021. 200-day line: out May 19. RSI 30/70: out May 23. Parabolic SAR: out Jun 16. MACD: out Jul 1. Ichimoku lasted longest: out Aug 3, 2021.\n\nOnly 5 of the 18 made it to Nov 2026.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nHypothetical backtest on Bitcoin only (BTC-USD, daily), Jan 2020 to Nov 2026, $10,000 per bot, fees included. One market is not the full 12-market trial verdict. Past results do not predict future results. Not financial advice.\n#tradingbot #bitcoin #backtesting #algotrading #botontrial",
+    "media": [
+      "reels/race-2021-six.mp4"
+    ]
   }
 ]
