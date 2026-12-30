@@ -4532,5 +4532,15 @@
     "media": [
       "reels/race-c3.mp4"
     ]
+  },
+  {
+    "key": "Z05-CRASH-WEEK-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-04T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "Bitcoin fell 45% in 7 days. 18 bots were trading it. 📉\n\nMar 5 to Mar 12, 2020. On Mar 12 alone Bitcoin dropped 37.2%.\n\n10 bots lost $0. They were already in cash: RSI 30/70, MACD, Supertrend, Turtle, EMA 9/21, 52-week high, RSI(2), Donchian 55, EMA ribbon, Keltner.\n5 lost a little: ICT Fair Value Gap -3.2%, ICT Sweep -6.8%, 200-day line -10.7%, Ichimoku -10.7%, Parabolic SAR -10.8%.\n3 lost 45.2%: Golden cross, Bollinger, Stochastic.\n\nWhich one is yours? Tell me below. Comment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nHypothetical backtest on Bitcoin only (BTC-USD, daily closes), Mar 5 to Mar 12, 2020, $10,000 per bot, fees included. One week on one market is not a full verdict. Past results do not predict future results. Not financial advice.\n#tradingbot #bitcoin #backtesting #algotrading #botontrial",
+    "media": [
+      "reels/race-crashweek.mp4"
+    ]
   }
 ]
