@@ -4542,5 +4542,15 @@
     "media": [
       "reels/race-crashweek.mp4"
     ]
+  },
+  {
+    "key": "Z06-VOTE5-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-05T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "5 trading bots. $10,000 each. Which would you trust? 🗳️\n\nVote first: comment A, B, C, D or E before you watch the reveal.\n\nA Golden cross · B MACD · C 52-week high · D EMA 9/21 · E Turtle\n\nThey all raced on Bitcoin from Jan 2020 to Nov 2026. One rule: fall 40% from your own peak and you're out.\nGolden cross: out Mar 12, 2020. MACD: out Jul 1, 2021. EMA 9/21: out Aug 19, 2022. Turtle: out Sep 13, 2022.\n52-week high: never knocked out. Worst drop -28.1%.\n\nOnly 1 of these 5 survived. Across all 18 bots in the race, 5 survived.\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nHypothetical backtest on Bitcoin only (BTC-USD, daily), Jan 2020 to Nov 2026, $10,000 per bot, fees included. One market is not the full 12-market trial verdict. Past results do not predict future results. Not financial advice.\n#tradingbot #bitcoin #backtesting #algotrading #botontrial",
+    "media": [
+      "reels/race-vote5.mp4"
+    ]
   }
 ]
