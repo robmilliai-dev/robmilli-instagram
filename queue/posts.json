@@ -4562,5 +4562,15 @@
     "media": [
       "reels/race-2021-six.mp4"
     ]
+  },
+  {
+    "key": "Z08-2022-NINE-BOTS-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-07T22:00:00Z",
+    "keyword": "BACKTEST",
+    "caption": "9 trading bots entered 2022. How many survived? 🤔\n\nComment your guess (0 to 9) before the end.\n\nSame race: 18 bots, $10,000 each, on Bitcoin since Jan 2020. One rule: fall 40% from your own peak and you're out. 9 were still alive on Jan 1, 2022.\nEMA 9/21: out Aug 19, 2022. Turtle: out Sep 13. ICT Sweep + MSS: out Nov 26. ICT Fair Value Gap: out Dec 15.\n5 survived 2022 and made it to Nov 2026: EMA ribbon (worst drop -33.9%), Donchian 55 (-35.0%), Keltner (-39.6%), 52-week high (-28.1%), RSI(2) (-34.0%).\n\nComment BACKTEST and I'll DM you the free prompt that puts any bot on trial.\n\nHypothetical backtest on Bitcoin only (BTC-USD, daily), Jan 2020 to Nov 2026, $10,000 per bot, fees included. Worst drops are over the whole race. One market is not the full 12-market trial verdict. ICT bots are our rule version of ICT ideas. Past results do not predict future results. Not financial advice.\n#tradingbot #bitcoin #backtesting #algotrading #botontrial",
+    "media": [
+      "reels/race-2022-nine.mp4"
+    ]
   }
 ]
