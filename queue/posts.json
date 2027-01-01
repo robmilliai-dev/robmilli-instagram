@@ -4646,7 +4646,8 @@
     "caption": "I built an AI film studio with 8 Claude agents. 🎬\n\nOne sentence in. A short film out.\n\nEach agent runs its own room:\n→ IDEA: pitches 3 concepts, keeps the one with the best ending\n→ WRITER: 5 short scenes, one line of narration each\n→ STORYBOARD: every shot, camera move and length\n→ DESIGNER: colors, characters, style\n→ ANIMATOR: codes every scene as a web canvas\n→ SOUND: free AI voice, music, hits on the big moments\n→ EDITOR: stitches frames and sound into one video\n→ PRODUCER: scores the cut 1 to 10, anything under 8 goes back\n\nIt's how I make my race videos: code, not cameras. And nothing is finished until I hit approve.\n\nFollow @robmilli.ai for a new AI system every day.\nFree weekly \"AI, Tested\" newsletter: milli-ai.com/newsletter.html\n\n#claude #aiagents #aivideo #aiautomation #claudecode",
     "media": [
       "b46-seb2/sb0102a2-film-studio-reel.mp4"
-    ]
+    ],
+    "cancelled": true
   },
   {
     "key": "SB0102B2-AI-TERMINAL",
@@ -4689,7 +4690,8 @@
       "b46-seb2/shop-6.jpg",
       "b46-seb2/shop-7.jpg",
       "b46-seb2/shop-8.jpg"
-    ]
+    ],
+    "cancelled": true
   },
   {
     "key": "SB0103A-COIN-SCANNER-REEL",
@@ -4715,7 +4717,8 @@
       "b47-seb/creator-6.jpg",
       "b47-seb/creator-7.jpg",
       "b47-seb/creator-8.jpg"
-    ]
+    ],
+    "cancelled": true
   },
   {
     "key": "SB0103C-8-AGENT-DESK-REEL",
@@ -4743,5 +4746,49 @@
       "b47-seb/c1-8.jpg"
     ],
     "keyword": "HEDGE"
+  },
+  {
+    "key": "SB0102A3-FILM-STUDIO-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-02T04:21:00Z",
+    "caption": "I built an AI film studio with 8 Claude agents. 🎬\n\nOne sentence in. A short film out.\n\nEach agent runs its own room:\n→ IDEA: pitches 3 concepts, keeps the one with the best ending\n→ WRITER: 5 short scenes, one line of narration each\n→ STORYBOARD: every shot, camera move and length\n→ DESIGNER: colors, characters, style\n→ ANIMATOR: codes every scene as a web canvas\n→ SOUND: free AI voice, music, hits on the big moments\n→ EDITOR: stitches frames and sound into one video\n→ PRODUCER: scores the cut 1 to 10, anything under 8 goes back\n\nIt's how I make my race videos: code, not cameras. And nothing is finished until I hit approve.\n\nComment \"STUDIO\" and I'll send you my free AI Studio prompt pack: 8 agent prompts you can set up in 20 minutes.\nFollow @robmilli.ai for a new AI system every day.\n\n#claude #aiagents #aivideo #aiautomation #claudecode",
+    "media": [
+      "b48-studio/sb0102a3-film-studio-reel.mp4"
+    ],
+    "keyword": "STUDIO"
+  },
+  {
+    "key": "SB0102D3-STORE-AI-TEAM",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-02T06:04:00Z",
+    "caption": "I gave my online store an AI team. 🛒\n\n6 workflows with Claude and your own Shopify exports. You approve every change.\n\n→ Listings: notes in, titles and descriptions out\n→ Storefront: homepage, about and FAQ drafted from your best reviews\n→ Inventory: one weekly export, low stock and reorders flagged\n→ Performance: paste your sales report, get the 3 things that matter\n→ Campaigns: email, subject lines and a social post in one go\n→ Fixes: a short improvement list every Monday\n\nThe goal isn't to let AI run your store. It's to stop doing the busywork yourself.\n\nTest every workflow before using it on a live store.\n\nComment \"STUDIO\" and I'll send you my free AI Studio prompt pack: 8 agent prompts you can set up in 20 minutes.\nFollow @robmilli.ai for a new AI system every day.\n\n#claude #shopify #ecommerce #aiautomation #aiagents",
+    "media": [
+      "b48-studio/shop-st-1.jpg",
+      "b48-studio/shop-st-2.jpg",
+      "b48-studio/shop-st-3.jpg",
+      "b48-studio/shop-st-4.jpg",
+      "b48-studio/shop-st-5.jpg",
+      "b48-studio/shop-st-6.jpg",
+      "b48-studio/shop-st-7.jpg",
+      "b48-studio/shop-st-8.jpg"
+    ],
+    "keyword": "STUDIO"
+  },
+  {
+    "key": "SB0103B2-CONTENT-TEAM",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-03T06:58:00Z",
+    "caption": "I built a content team from 8 AI agents. 🤖\n\nEach one owns one job:\n\n🔍 Research: what's working in your niche right now\n🧲 Hooks: 10 fresh hooks in your voice, never copied\n✍️ Scripts: one idea, one promise, one payoff\n🎨 Design: slides and covers, brand locked\n🎬 Clips: Reels cut from the script\n📝 Captions: one clear ask per post\n💬 DMs: drafts replies to keyword comments, you approve\n📊 Analytics: grades every post each Monday, then the loop starts again\n\nYou stop starting from a blank page every day. You review everything before it posts.\n\nComment \"STUDIO\" and I'll send you my free AI Studio prompt pack: 8 agent prompts you can set up in 20 minutes.\nFollow @robmilli.ai for a new AI system every day.\n\n#claude #aiagents #contentcreation #personalbranding #aiautomation",
+    "media": [
+      "b48-studio/creator-st-1.jpg",
+      "b48-studio/creator-st-2.jpg",
+      "b48-studio/creator-st-3.jpg",
+      "b48-studio/creator-st-4.jpg",
+      "b48-studio/creator-st-5.jpg",
+      "b48-studio/creator-st-6.jpg",
+      "b48-studio/creator-st-7.jpg",
+      "b48-studio/creator-st-8.jpg"
+    ],
+    "keyword": "STUDIO"
   }
 ]
