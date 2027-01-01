@@ -4690,5 +4690,58 @@
       "b46-seb2/shop-7.jpg",
       "b46-seb2/shop-8.jpg"
     ]
+  },
+  {
+    "key": "SB0103A-COIN-SCANNER-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-03T06:44:00Z",
+    "caption": "This AI prompt shouldn't be free. 🛰️\n\n4 AI agents hunting new coins:\n\n→ SCAN: finds fresh coins and sudden volume, day and night\n→ RISK: one wallet owns most of the supply? Can't sell? Blocked\n→ ENTRY: stop where the idea is wrong, target at 2x the risk, 1% max at risk\n→ EXIT: decided before the entry. Target hit, take profit. Stop hit, out\n\nThe smart part isn't the money. It's the memory: every flagged developer and wallet goes on a blocklist, so the same trap can't catch you twice.\n\nViral posts show huge wins from a single day. I test before I trust: we raced 18 popular bots on Bitcoin since 2020, $10,000 each, out at a 40% drop. Only 5 survived.\n\nComment \"ARENA\" and I'll send you the free plan prompt: screenshot a chart, get entry, stop, target and size.\n\nHypothetical backtest, Bitcoin only, Jan 2020 to Nov 2026, fees included. Educational only, it never places trades. Not financial advice.\n\n#claude #cryptotrading #aitrading #aiagents #tradingbot",
+    "media": [
+      "b47-seb/sb0103a-coin-scanner-reel.mp4"
+    ],
+    "keyword": "ARENA"
+  },
+  {
+    "key": "SB0103B-CONTENT-TEAM",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-03T06:58:00Z",
+    "caption": "I built a content team from 8 AI agents. 🤖\n\nEach one owns one job:\n\n🔍 Research: what's working in your niche right now\n🧲 Hooks: 10 fresh hooks in your voice, never copied\n✍️ Scripts: one idea, one promise, one payoff\n🎨 Design: slides and covers, brand locked\n🎬 Clips: Reels cut from the script\n📝 Captions: one clear ask per post\n💬 DMs: drafts replies to keyword comments, you approve\n📊 Analytics: grades every post each Monday, then the loop starts again\n\nYou stop starting from a blank page every day. You review everything before it posts.\n\nFollow @robmilli.ai for a new AI system every day.\nFree weekly \"AI, Tested\" newsletter: milli-ai.com/newsletter.html\n\n#claude #aiagents #contentcreation #personalbranding #aiautomation",
+    "media": [
+      "b47-seb/creator-1.jpg",
+      "b47-seb/creator-2.jpg",
+      "b47-seb/creator-3.jpg",
+      "b47-seb/creator-4.jpg",
+      "b47-seb/creator-5.jpg",
+      "b47-seb/creator-6.jpg",
+      "b47-seb/creator-7.jpg",
+      "b47-seb/creator-8.jpg"
+    ]
+  },
+  {
+    "key": "SB0103C-8-AGENT-DESK-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-03T07:25:00Z",
+    "caption": "I gave Claude a crypto desk with 8 AI agents. 🧠\n\n→ Scanner: finds the movers\n→ Volume: no real money behind it? No trade\n→ Rug checker: who owns the supply, and can you even sell?\n→ Sizer: never more than 1% of the account at risk\n→ Executor: no stop, no entry\n→ Stop guard: watches every minute, only moves the stop up\n→ Take profit: out on a rule, not a feeling\n→ Logger: every trade written down so the team gets better\n\nA 20-hour win proves nothing. Here's why the stop guard matters: in March 2020 Bitcoin fell 45% in 7 days. 10 of our 18 test bots were in cash and lost nothing. 3 fell the full 45%.\n\nComment \"BOTS\" and I'll send you my free team prompt: 7 bots vote YES or NO on any coin or stock, and the Risk bot can veto.\n\nHypothetical backtest, Bitcoin only, Mar 5 to 12 2020, fees included. Educational only, it never places trades. Not financial advice.\n\n#claude #aitrading #cryptotrading #aiagents #claudecode",
+    "media": [
+      "b47-seb/sb0103c-8-agent-desk-reel.mp4"
+    ],
+    "keyword": "BOTS"
+  },
+  {
+    "key": "SB0103D-HEDGE-FUND-TEAM",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-03T07:30:00Z",
+    "caption": "I rebuilt a hedge fund team with 6 AI agents. 🏦\n\nOne Claude chat. Six seats at the table:\n\n→ Macro: what's happening in the economy that matters right now?\n→ Fundamentals: what do the company's own numbers say? Facts only\n→ Chart: what does the trend say?\n→ Risk Manager: can VETO. If Risk says no, the idea is dead\n→ Devil's Advocate: makes the best case against it\n→ The Boss: one call. PASS, WATCH or CANDIDATE, plus the #1 reason against\n\nIt never buys or sells. It does the homework, you make the call.\n\nComment \"HEDGE\" and I'll send you the full setup guide for free.\n\nResearch tool only. Not financial advice.\nFollow @robmilli.ai for more AI trading systems.\n\n#claude #aiagents #hedgefund #investing #aitrading",
+    "media": [
+      "b47-seb/c1-1.jpg",
+      "b47-seb/c1-2.jpg",
+      "b47-seb/c1-3.jpg",
+      "b47-seb/c1-4.jpg",
+      "b47-seb/c1-5.jpg",
+      "b47-seb/c1-6.jpg",
+      "b47-seb/c1-7.jpg",
+      "b47-seb/c1-8.jpg"
+    ],
+    "keyword": "HEDGE"
   }
 ]
