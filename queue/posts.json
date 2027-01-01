@@ -4582,5 +4582,57 @@
     "media": [
       "reels/race-duel.mp4"
     ]
+  },
+  {
+    "key": "SB0102A-FILM-STUDIO-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-02T04:21:00Z",
+    "caption": "I built an AI film studio with 8 Claude agents. 🎬\n\nOne sentence in. A short film out.\n\nEach agent runs its own room:\n→ IDEA: pitches 3 concepts, keeps the one with the best ending\n→ WRITER: 5 short scenes, one line of narration each\n→ STORYBOARD: every shot, camera move and length\n→ DESIGNER: colors, characters, style\n→ ANIMATOR: codes every scene as a web canvas\n→ SOUND: free AI voice, music, hits on the big moments\n→ EDITOR: stitches frames and sound into one video\n→ PRODUCER: scores the cut 1 to 10, anything under 8 goes back\n\nIt's how I make my race videos: code, not cameras. And nothing is finished until I hit approve.\n\nFollow @robmilli.ai for a new AI system every day.\nFree weekly \"AI, Tested\" newsletter: milli-ai.com/newsletter.html\n\n#claude #aiagents #aivideo #aiautomation #claudecode",
+    "media": [
+      "b46-seb/sb0102a-film-studio-reel.mp4"
+    ]
+  },
+  {
+    "key": "SB0102B-AI-TERMINAL",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-02T05:06:00Z",
+    "caption": "I built my own AI trading terminal with Claude. 🖥️\n\nA Bloomberg Terminal costs about $30,000 a year. Mine runs on free, open-source OpenBB plus Claude.\n\nHere's the workflow:\nPull real prices → do the math in code → Claude writes the brief → check one number → repeat every morning\n\n📥 Data: a year of daily prices for my watchlist, saved to a file\n🧮 Math: day and week moves, 50 and 200-day averages, 52-week highs and lows\n📝 Brief: under 200 words, every number dated\n✅ Checker: anything missing says \"not in data\"\n⏰ Daily: a new dated brief every morning\n\nThe goal isn't more screens. It's one honest brief built only from real numbers.\n\nComment \"TERMINAL\" and I'll send you the full setup guide for free.\n\nEducational only. It never places trades. OpenBB is free and open-source, not a Bloomberg product. Not financial advice.\nFollow @robmilli.ai for more AI trading systems.\n\n#claude #aitrading #openbb #tradingtools #aiagents",
+    "media": [
+      "b46-seb/terminal-1.jpg",
+      "b46-seb/terminal-2.jpg",
+      "b46-seb/terminal-3.jpg",
+      "b46-seb/terminal-4.jpg",
+      "b46-seb/terminal-5.jpg",
+      "b46-seb/terminal-6.jpg",
+      "b46-seb/terminal-7.jpg",
+      "b46-seb/terminal-8.jpg"
+    ],
+    "keyword": "TERMINAL"
+  },
+  {
+    "key": "SB0102C-247-CRYPTO-DESK-REEL",
+    "kind": "reel",
+    "scheduledAt": "2027-01-02T06:01:00Z",
+    "caption": "I turned Claude into a 24/7 crypto trading desk. 🌙\n\nCrypto never closes. I do. So 6 agents do the homework:\n\n→ WATCHER: checks every chart on my list, day and night\n→ BREAKOUT: is price above its 20-day high?\n→ PULLBACK: did it dip in an uptrend and bounce?\n→ RISK: reward too small for the risk? Rejected\n→ JUDGE: APPROVE FOR REVIEW, WATCHLIST or REJECT\n→ TEXTER: pings my phone only on an approve\n\nIt never places a trade. It does the homework, I make the call.\n\nViral repos claim huge returns in a few hours. I test before I trust: the bot version of this desk (Desk 24/7) was profitable on 36 of 43 markets in our backtest, 2010 to Oct 2026.\n\nComment \"24/7\" and I'll send you the free prompt that runs it on any chart today, plus the plan for the 24/7 version.\n\nHypothetical backtest, fees included. Past results do not predict future results. Not financial advice.\nFollow @robmilli.ai for more AI trading systems.\n\n#claude #cryptotrading #aitrading #aiagents #tradingbot",
+    "media": [
+      "b46-seb/sb0102c-247-crypto-desk-reel.mp4"
+    ],
+    "keyword": "24/7"
+  },
+  {
+    "key": "SB0102D-STORE-AI-TEAM",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-02T06:04:00Z",
+    "caption": "I gave my online store an AI team. 🛒\n\n6 workflows with Claude and your own Shopify exports. You approve every change.\n\n→ Listings: notes in, titles and descriptions out\n→ Storefront: homepage, about and FAQ drafted from your best reviews\n→ Inventory: one weekly export, low stock and reorders flagged\n→ Performance: paste your sales report, get the 3 things that matter\n→ Campaigns: email, subject lines and a social post in one go\n→ Fixes: a short improvement list every Monday\n\nThe goal isn't to let AI run your store. It's to stop doing the busywork yourself.\n\nTest every workflow before using it on a live store.\n\nFollow @robmilli.ai for a new AI system every day.\nFree weekly \"AI, Tested\" newsletter: milli-ai.com/newsletter.html\n\n#claude #shopify #ecommerce #aiautomation #aiagents",
+    "media": [
+      "b46-seb/shop-1.jpg",
+      "b46-seb/shop-2.jpg",
+      "b46-seb/shop-3.jpg",
+      "b46-seb/shop-4.jpg",
+      "b46-seb/shop-5.jpg",
+      "b46-seb/shop-6.jpg",
+      "b46-seb/shop-7.jpg",
+      "b46-seb/shop-8.jpg"
+    ]
   }
 ]
