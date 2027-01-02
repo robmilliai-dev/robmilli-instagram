@@ -4814,7 +4814,8 @@
       "b49-v2/film-7.jpg",
       "b49-v2/film-8.jpg"
     ],
-    "keyword": "STUDIO"
+    "keyword": "STUDIO",
+    "cancelled": true
   },
   {
     "key": "SB0103F-AI-BLOOMBERG-TERMINAL",
@@ -4830,6 +4831,41 @@
       "b49-v2/terminal-6.jpg",
       "b49-v2/terminal-7.jpg",
       "b49-v2/terminal-8.jpg"
+    ],
+    "keyword": "TERMINAL",
+    "cancelled": true
+  },
+  {
+    "key": "SB0103E2-HOLLYWOOD-STUDIO",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-03T04:21:00Z",
+    "caption": "I turned Claude into my own Hollywood studio. 🎬\nI rebuilt the whole studio with 8 AI agents.\n\nHere's the team:\n💡 Idea: pitches 3 ideas, keeps the best ending\n✍️ Writer: 5 short scenes, one voice line each\n🎞️ Storyboard: every shot planned to the second\n🎨 Designer: colours, characters, style, locked\n🖥️ Animator: codes every scene, no camera needed\n🎧 Sound: voice, music, hits on the big moments\n✂️ Editor: stitches it into one clean cut\n⭐ Producer: grades it 1 to 10, under 8 goes back\n\nHere's how it works:\nOne sentence → story → script → shots → design → animation → sound → final cut\n\nThe goal isn't to replace filmmakers. It's to get from idea to finished film in one afternoon.\n\nYou approve every cut. Independent concept. Not affiliated with any studio.\n\nComment \"STUDIO\" and I'll send you the full setup guide 👇\nFollow @robmilli.ai for a new AI system every day.\n\n#claude #aiagents #aivideo #aifilm #aiautomation",
+    "media": [
+      "b49-v2b/film-1.jpg",
+      "b49-v2b/film-2.jpg",
+      "b49-v2b/film-3.jpg",
+      "b49-v2b/film-4.jpg",
+      "b49-v2b/film-5.jpg",
+      "b49-v2b/film-6.jpg",
+      "b49-v2b/film-7.jpg",
+      "b49-v2b/film-8.jpg"
+    ],
+    "keyword": "STUDIO"
+  },
+  {
+    "key": "SB0103F2-AI-BLOOMBERG-TERMINAL",
+    "kind": "carousel",
+    "scheduledAt": "2027-01-03T05:06:00Z",
+    "caption": "I built my own AI Bloomberg terminal. 🖥️\nI rebuilt the whole desk with 5 AI agents.\n\nHere's the team:\n📥 Data: a year of real daily prices, saved to a file\n🧮 Math: moves, averages, 52-week highs and lows, in code\n📝 Brief: Claude writes it, under 200 words, every number dated\n✅ Checker: anything missing says \"not in data\"\n⏰ Every morning: a fresh brief by 7:00\n\nHere's how it works:\nReal prices → math in code → Claude writes the brief → check every number → repeat every morning\n\nThe goal isn't more screens. It's one honest brief built only from real numbers.\n\nThe real terminal costs about $30,000 a year. This runs on free, open-source data plus Claude. Educational only, it never places trades. Independent concept. Not affiliated with Bloomberg. Not financial advice.\n\nComment \"TERMINAL\" and I'll send you the full setup guide 👇\nFollow @robmilli.ai for a new AI system every day.\n\n#claude #aitrading #tradingtools #aiagents #openbb",
+    "media": [
+      "b49-v2b/terminal-1.jpg",
+      "b49-v2b/terminal-2.jpg",
+      "b49-v2b/terminal-3.jpg",
+      "b49-v2b/terminal-4.jpg",
+      "b49-v2b/terminal-5.jpg",
+      "b49-v2b/terminal-6.jpg",
+      "b49-v2b/terminal-7.jpg",
+      "b49-v2b/terminal-8.jpg"
     ],
     "keyword": "TERMINAL"
   }
